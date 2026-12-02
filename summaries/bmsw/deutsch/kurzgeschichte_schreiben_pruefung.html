@@ -1,0 +1,2350 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Eine Kurzgeschichte schreiben – Merkmale, Techniken, Schreibplan · Prüfungsvorbereitung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef3f5;
+  --surface:#ffffff;
+  --surface-soft:#edf3f6;
+  --text:#152229;
+  --muted:#5d7079;
+  --border:#d3e0e6;
+  --border-strong:#b2c7d0;
+  --ink:#0f4555;
+  --ink-soft:#e2eff4;
+  --amber:#9a6412;
+  --amber-soft:#fcf1dc;
+  --green:#e1f0e6;
+  --green-text:#1d6137;
+  --red:#fbe4e0;
+  --red-text:#9d3020;
+  --blue:#e4ecf8;
+  --blue-text:#1e4a85;
+  --shadow:0 18px 45px rgba(15,69,85,.11);
+  --radius:20px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:
+    radial-gradient(circle at top left,rgba(15,69,85,.14),transparent 34%),
+    radial-gradient(circle at 92% 6%,rgba(154,100,18,.12),transparent 32%),
+    linear-gradient(180deg,#fbfdfe 0%,var(--bg) 44%,#e3ecf0 100%);
+  line-height:1.6;
+  overflow-wrap:break-word;
+  overflow-x:clip;
+  -webkit-text-size-adjust:100%;
+}
+h1,h2,h3,h4{font-family:Spectral,Georgia,"Times New Roman",serif;letter-spacing:-.01em;}
+a{color:var(--ink);}
+header{max-width:1160px;margin:0 auto;padding:44px 20px 22px;}
+.hero{
+  background:linear-gradient(135deg,#ffffff 0%,#e7f2f6 55%,#fdf4e3 100%);
+  border:1px solid var(--border);border-radius:28px;box-shadow:var(--shadow);
+  padding:32px;position:relative;overflow:hidden;
+}
+.hero::after{content:"";position:absolute;width:300px;height:300px;border-radius:999px;
+  background:rgba(15,69,85,.07);right:-100px;top:-130px;}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;
+  background:var(--ink-soft);color:var(--ink);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;}
+h1{margin:16px 0 12px;max-width:900px;font-size:clamp(30px,5vw,52px);line-height:1.06;}
+.lead{max-width:880px;color:var(--muted);font-size:18px;margin:0;position:relative;}
+.hero-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-top:26px;position:relative;}
+.kpi{background:rgba(255,255,255,.82);border:1px solid rgba(211,224,230,.9);border-radius:16px;padding:15px;}
+.kpi strong{display:block;font-size:21px;color:var(--ink);margin-bottom:2px;font-family:Spectral,serif;}
+.kpi span{font-size:13px;color:var(--muted);}
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr);min-height:100vh;}
+aside.sidebar{position:sticky;top:0;height:100vh;overflow:auto;padding:26px 20px;
+  background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-right:1px solid var(--border);}
+.sidebar .logo{display:flex;gap:12px;align-items:center;margin-bottom:20px;}
+.sidebar .mark{flex:none;width:45px;height:45px;border-radius:15px;
+  background:linear-gradient(135deg,var(--ink),var(--amber));box-shadow:var(--shadow);}
+.sidebar .logo strong{display:block;font-size:1rem;font-family:Spectral,Georgia,serif;}
+.sidebar .logo span{font-size:.82rem;color:var(--muted);}
+nav.toc ul{list-style:none;margin:0;padding:0;}
+nav.toc a{display:block;text-decoration:none;padding:9px 12px;margin:3px 0;border-radius:13px;
+  color:var(--muted);font-weight:650;font-size:.92rem;}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--ink-soft);color:var(--ink);}
+.sidebar-note{margin-top:18px;font-size:13px;color:var(--muted);}
+.content{min-width:0;}
+main{max-width:1160px;margin:0 auto;padding:12px 20px 90px;}
+section{margin-top:44px;scroll-margin-top:70px;}
+section>h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 6px;}
+.section-sub{color:var(--muted);margin:0 0 20px;max-width:880px;}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:22px;box-shadow:0 8px 24px rgba(15,69,85,.05);margin-bottom:16px;}
+.card h3{margin:0 0 10px;font-size:21px;}
+.card h4{margin:18px 0 6px;font-size:17px;}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;
+  background:var(--amber-soft);color:var(--amber);margin-right:6px;}
+.tag.lz{background:var(--blue);color:var(--blue-text);}
+.tag.lvl{background:var(--ink-soft);color:var(--ink);}
+.callout{border-left:4px solid var(--ink);background:var(--surface-soft);border-radius:0 14px 14px 0;
+  padding:14px 16px;margin:14px 0;}
+.callout.warn{border-left-color:#c0392b;background:var(--red);}
+.callout.warn strong{color:var(--red-text);}
+.callout.tip{border-left-color:var(--green-text);background:var(--green);}
+.callout.tip strong{color:var(--green-text);}
+.callout.quote{border-left-color:var(--amber);background:var(--amber-soft);font-style:italic;}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0;border-radius:14px;border:1px solid var(--border);}
+table{border-collapse:collapse;width:100%;min-width:520px;background:var(--surface);font-size:15px;}
+th,td{padding:10px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border);}
+thead th{background:var(--ink);color:#fff;font-weight:600;position:sticky;top:0;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:nth-child(even){background:var(--surface-soft);}
+td.term{font-weight:700;color:var(--ink);white-space:normal;}
+ul.clean{margin:8px 0;padding-left:20px;}
+ul.clean li{margin-bottom:5px;}
+.tt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:1px solid var(--border);
+  border-radius:14px;overflow:hidden;margin:14px 0;}
+.tt>div{padding:14px 16px;}
+.tt .t{background:var(--red);border-right:1px solid var(--border);}
+.tt .s{background:var(--green);}
+.tt b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;}
+.tt .t b{color:var(--red-text);}
+.tt .s b{color:var(--green-text);}
+.arc{display:grid;gap:8px;margin:16px 0;}
+.akt{display:grid;grid-template-columns:72px 1fr;gap:14px;align-items:start;
+  border:1px solid var(--border);border-radius:14px;padding:12px 14px;background:var(--surface-soft);}
+.akt .no{font-family:Spectral,serif;font-size:26px;font-weight:700;color:var(--amber);text-align:center;line-height:1.1;}
+.akt .no small{display:block;font-size:11px;font-family:Inter,sans-serif;color:var(--muted);font-weight:600;text-transform:uppercase;}
+.akt b{color:var(--ink);}
+.ex{border:1px solid var(--border);border-radius:16px;padding:18px;margin-bottom:14px;background:var(--surface);}
+.ex-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;}
+.ex-head h4{margin:0;font-size:18px;flex:1 1 240px;}
+details{border:1px solid var(--border);border-radius:12px;background:var(--surface-soft);padding:0 14px;margin-top:12px;}
+details[open]{padding-bottom:12px;}
+summary{cursor:pointer;font-weight:600;padding:11px 0;color:var(--ink);list-style:none;}
+summary::-webkit-details-marker{display:none;}
+summary::before{content:"\25B8 ";display:inline-block;}
+details[open] summary::before{content:"\25BE ";}
+summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px;}
+.quiz-q{border:1px solid var(--border);border-radius:14px;padding:14px 16px;margin-bottom:12px;background:var(--surface);}
+.quiz-q p.q{font-weight:600;margin:0 0 10px;}
+.opts{display:grid;gap:8px;}
+.opt{text-align:left;font:inherit;font-size:15px;cursor:pointer;padding:10px 13px;border-radius:11px;
+  border:1px solid var(--border);background:var(--surface-soft);color:var(--text);transition:.12s;}
+.opt:hover{border-color:var(--ink);}
+.opt:focus-visible{outline:2px solid var(--ink);outline-offset:2px;}
+.opt.correct{background:var(--green);border-color:var(--green-text);color:var(--green-text);font-weight:600;}
+.opt.wrong{background:var(--red);border-color:var(--red-text);color:var(--red-text);}
+.fb{margin:10px 0 0;font-size:14px;color:var(--muted);min-height:1.2em;}
+.scorebar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;
+  background:var(--ink);color:#fff;border-radius:14px;padding:12px 18px;margin-bottom:16px;}
+.scorebar strong{font-family:Spectral,serif;font-size:20px;}
+.scorebar button{font:inherit;font-weight:600;cursor:pointer;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.14);color:#fff;padding:7px 14px;border-radius:999px;}
+.checklist{list-style:none;padding:0;margin:0;}
+.checklist li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--border);}
+.checklist li:last-child{border-bottom:none;}
+.checklist input{margin-top:5px;width:17px;height:17px;accent-color:var(--ink);flex-shrink:0;}
+.steps{display:grid;gap:10px;}
+.step{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;
+  border:1px solid var(--border);border-radius:12px;padding:11px 14px;background:var(--surface-soft);}
+.step .n{font-weight:700;color:var(--amber);font-family:Spectral,serif;font-size:19px;}
+.iceberg{display:grid;gap:0;border:1px solid var(--border);border-radius:16px;overflow:hidden;margin:14px 0;}
+.iceberg .top{background:linear-gradient(180deg,#ffffff,#f1f8fb);padding:16px;}
+.iceberg .water{height:3px;background:repeating-linear-gradient(90deg,var(--ink) 0 14px,transparent 14px 24px);}
+.iceberg .bot{background:linear-gradient(180deg,#dceaf1,#c9dfe9);padding:16px;}
+.iceberg b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink);margin-bottom:6px;}
+footer{max-width:1160px;margin:0 auto;padding:26px 20px 60px;color:var(--muted);font-size:14px;
+  border-top:1px solid var(--border);}
+.backlink{display:inline-block;margin-top:8px;font-weight:600;}
+@media(max-width:980px){
+  .layout{display:block;}
+  aside.sidebar{position:sticky;top:0;z-index:30;height:auto;overflow:visible;
+    padding:10px 0 8px;border-right:0;border-bottom:1px solid var(--border);
+    background:rgba(255,255,255,.95);}
+  .sidebar .logo{margin:0 14px 8px;gap:10px;}
+  .sidebar .mark{width:34px;height:34px;border-radius:11px;}
+  .sidebar .logo strong{font-size:.95rem;}
+  .sidebar .logo span{font-size:.76rem;}
+  nav.toc ul{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;padding:2px 14px;}
+  nav.toc ul::-webkit-scrollbar{display:none;}
+  nav.toc li{flex:none;}
+  nav.toc a{margin:0;white-space:nowrap;padding:8px 13px;font-size:.88rem;
+    border:1px solid var(--border);background:var(--surface);}
+  .sidebar-note{display:none;}
+  section{scroll-margin-top:110px;}
+  thead th{position:static;}
+}
+@media(max-width:880px){
+  .grid2,.grid3,.hero-grid,.tt{grid-template-columns:1fr;}
+  .tt .t{border-right:0;border-bottom:1px solid var(--border);}
+  .hero{padding:22px 18px;border-radius:22px;}
+  header{padding:20px 14px 12px;}
+  main{padding:10px 14px 70px;}
+  .card{padding:16px;border-radius:16px;}
+  .lead{font-size:16.5px;}
+  section{margin-top:34px;}
+  .ex{padding:15px;}
+  table{min-width:440px;font-size:14.5px;}
+  th,td{padding:9px 11px;}
+}
+@media(max-width:640px){
+  .hero-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .kpi{padding:12px;}
+  .kpi strong{font-size:18px;}
+  .opt{padding:12px 14px;min-height:46px;}
+  summary{padding:13px 0;}
+  details{padding:0 12px;}
+  .akt{grid-template-columns:56px 1fr;gap:10px;padding:11px 12px;}
+  .akt .no{font-size:22px;}
+  .step{grid-template-columns:30px 1fr;gap:8px;}
+  .scorebar{padding:11px 14px;}
+  .scorebar button{padding:9px 15px;}
+  .callout{padding:12px 13px;}
+  ul.clean{padding-left:18px;}
+  footer{padding:22px 14px 48px;}
+}
+@media(max-width:400px){
+  .hero-grid{grid-template-columns:1fr;}
+  table{min-width:340px;font-size:14px;}
+  th,td{padding:8px 9px;}
+}
+@media print{
+  .layout{display:block;}
+  aside.sidebar{display:none;}
+  details{page-break-inside:avoid;padding-bottom:12px;}
+  details>summary{display:none;}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+  <div class="logo">
+    <div class="mark"></div>
+    <div><strong>Kurzgeschichte schreiben</strong><span>Deutsch · Literarisches Schreiben</span></div>
+  </div>
+  <nav class="toc" aria-label="Seitennavigation">
+    <ul>
+      <li><a href="#ueberblick">Überblick &amp; Prüfungsfokus</a></li>
+      <li><a href="#merkmale">1 · Merkmale der Kurzgeschichte</a></li>
+      <li><a href="#show">2 · Show, don't tell</a></li>
+      <li><a href="#perspektive">3 · Erzählperspektiven</a></li>
+      <li><a href="#darstellungsformen">4 · Darstellungsformen</a></li>
+      <li><a href="#modus">5 · Indirekte Rede &amp; Modus</a></li>
+      <li><a href="#konflikt">6 · Konflikt</a></li>
+      <li><a href="#symbole">7 · Symbole</a></li>
+      <li><a href="#aufbau">8 · Aufbau, Zeit, Figuren, Sprache</a></li>
+      <li><a href="#schreibplan">9 · Der Schreibplan</a></li>
+      <li><a href="#ueberarbeiten">10 · Überarbeiten</a></li>
+      <li><a href="#fehler">11 · Typische Fehler</a></li>
+      <li><a href="#uebungen">Übungen (Level 1–5)</a></li>
+      <li><a href="#quiz">Quiz</a></li>
+      <li><a href="#simulation">Prüfungssimulation</a></li>
+      <li><a href="#lastminute">Last-Minute-Repetition</a></li>
+    </ul>
+  </nav>
+  <p class="sidebar-note">Tipp: Die Theorieteile einmal lesen, dann direkt zu den Übungen springen. Beim Schreiben zählt nicht, was du über Kurzgeschichten weisst, sondern was du anwendest.</p>
+</aside>
+<div class="content">
+
+<header>
+  <div class="hero">
+    <span class="eyebrow">BMSW · Deutsch · Literarisches Schreiben</span>
+    <h1>Eine Kurzgeschichte schreiben</h1>
+    <p class="lead">Alles, was du für die Schreibprüfung brauchst: die Merkmale der Textsorte,
+      die vier Schreibtechniken (Show don't tell, Darstellungsformen, Konflikt, Symbole),
+      den Spannungsbogen, den vollständigen Schreibplan und die Kriterien, nach denen
+      dein Text beurteilt wird — mit Übungen, Musterlösungen und einer Prüfungssimulation.</p>
+    <div class="hero-grid">
+      <div class="kpi"><strong>11</strong><span>Lernbereiche</span></div>
+      <div class="kpi"><strong>18</strong><span>Übungen, Level 1–5</span></div>
+      <div class="kpi"><strong>12</strong><span>Quizfragen</span></div>
+      <div class="kpi"><strong>1</strong><span>Prüfungssimulation</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="ueberblick">
+  <h2>Überblick und Prüfungsfokus</h2>
+  <p class="section-sub">Was in dieser Prüfung wirklich zählt — und was nur Hintergrund ist.</p>
+
+  <div class="card">
+    <h3>Worum es geht</h3>
+    <p>Du schreibst eine eigene Kurzgeschichte. Bewertet wird nicht Kreativität im luftleeren
+      Raum, sondern ob du die <b>Merkmale der Textsorte</b> und die <b>Schreibtechniken</b>
+      bewusst einsetzt. Eine hübsch erzählte Geschichte ohne Konflikt, ohne offenen Schluss
+      und ohne Andeutung ist keine Kurzgeschichte — sie ist eine Erzählung.</p>
+    <p>Gleichzeitig kann ein Teil der Prüfung aus <b>Analysefragen</b> bestehen: eine Textstelle
+      einer Darstellungsform zuordnen, eine Erzählperspektive bestimmen, ein Symbol deuten
+      oder beurteilen, ob ein fremder Text die Merkmale der Kurzgeschichte erfüllt. Beide
+      Richtungen — schreiben und erkennen — sind in dieser Zusammenfassung abgedeckt.</p>
+  </div>
+
+  <div class="grid3">
+    <div class="card">
+      <h3>Unbedingt können</h3>
+      <ul class="clean">
+        <li>Eine Szene in «Show» statt «Tell» umschreiben</li>
+        <li>Die drei Erzählperspektiven unterscheiden</li>
+        <li>Die sechs Darstellungsformen erkennen <em>und</em> einsetzen</li>
+        <li>Erlebte Rede und inneren Monolog auseinanderhalten</li>
+        <li>Einen tragfähigen Konflikt konstruieren</li>
+        <li>Ein Symbol einbauen, ohne es zu erklären</li>
+        <li>Unmittelbar einsteigen und offen schliessen</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Auswendig wissen</h3>
+      <ul class="clean">
+        <li>Merkmalsliste der Kurzgeschichte</li>
+        <li>Personal / auktorial / neutral mit Formel</li>
+        <li>Erzählerrede (3) und Figurenrede (4)</li>
+        <li>Erlebte Rede = 3. Person, Präteritum</li>
+        <li>Innerer Monolog = 1. Person, Präsens</li>
+        <li>Konjunktiv I / II in der indirekten Rede</li>
+        <li>Spannungsbogen: Anfang → Entwicklung → Höhepunkt → Schluss</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Häufige Fehler</h3>
+      <ul class="clean">
+        <li>Figuren mit Adjektiven beschreiben statt in Handlung zeigen</li>
+        <li>Lange Vorgeschichte vor dem eigentlichen Einstieg</li>
+        <li>Zu viele Figuren, zu lange Zeitspanne</li>
+        <li>Das Symbol am Schluss erklären</li>
+        <li>Moral als Schlusssatz ausformulieren</li>
+        <li>Erlebte Rede mit innerem Monolog verwechseln</li>
+        <li>Indirekte Rede im Indikativ statt Konjunktiv</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Lernziel-Abdeckung</h3>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Nr.</th><th>Lernziel</th><th>Abschnitt</th><th>Übung</th></tr></thead>
+        <tbody>
+          <tr><td class="term">L1</td><td>Merkmale der Kurzgeschichte kennen und an einem Text prüfen</td><td>1</td><td>Ü1, Ü13, Ü17</td></tr>
+          <tr><td class="term">L2</td><td>Show, don't tell anwenden (Sinne, Konkretion, indirekte Charakterisierung)</td><td>2</td><td>Ü2, Ü3, Ü14</td></tr>
+          <tr><td class="term">L3</td><td>Erzählperspektiven unterscheiden und bewusst wählen</td><td>3</td><td>Ü4, Ü11</td></tr>
+          <tr><td class="term">L4</td><td>Erzählerrede: Bericht, Beschreibung, Kommentar</td><td>4</td><td>Ü5, Ü12</td></tr>
+          <tr><td class="term">L5</td><td>Figurenrede: direkte, indirekte, erlebte Rede, innerer Monolog</td><td>4</td><td>Ü5, Ü6, Ü12</td></tr>
+          <tr><td class="term">L6</td><td>Indirekte Rede mit Konjunktiv I/II und ihre Wirkung</td><td>5</td><td>Ü7, Ü15</td></tr>
+          <tr><td class="term">L7</td><td>Konflikttypen, Funktion und Entwicklung des Konflikts</td><td>6</td><td>Ü8, Ü16</td></tr>
+          <tr><td class="term">L8</td><td>Symbole finden, einsetzen und deuten</td><td>7</td><td>Ü9, Ü13</td></tr>
+          <tr><td class="term">L9</td><td>Spannungsbogen, Zeitgestaltung, Figurenkonstellation, Sprache</td><td>8</td><td>Ü10, Ü17</td></tr>
+          <tr><td class="term">L10</td><td>Mit dem Schreibplan von der Idee zur Geschichte</td><td>9</td><td>Ü17, Simulation</td></tr>
+          <tr><td class="term">L11</td><td>Den eigenen Text nach Kriterien überarbeiten</td><td>10</td><td>Ü18</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="merkmale">
+  <h2>1 · Merkmale der Kurzgeschichte</h2>
+  <p class="section-sub">Die Textsorte in ihren harten Eigenschaften — das ist die Checkliste, an der dein Text gemessen wird.</p>
+
+  <div class="card">
+    <h3>Das Eisbergprinzip</h3>
+    <div class="callout quote">
+      «The dignity of movement of an iceberg is due to only one-eighth of it being above water.»
+      — Ernest Hemingway
+    </div>
+    <p>Eine Kurzgeschichte ist wie ein Eisberg: Nur der kleinste Teil ist sichtbar, ihr Wesen
+      schwimmt unter der Wasseroberfläche. Hinter dem, was dasteht, verbirgt sich viel mehr
+      «Masse», als man zunächst denkt. Das ist kein hübsches Bild, sondern eine <b>Arbeitsanweisung</b>:
+      Du musst beim Schreiben mehr über deine Figuren wissen, als du aufschreibst — und du
+      musst das Wichtigste <em>verschweigen</em>, damit die Lesenden es selbst finden.</p>
+    <div class="iceberg">
+      <div class="top"><b>Über Wasser — was im Text steht</b>
+        Eine kurze Szene, ein Gespräch, zwei Gesten, ein Gegenstand, ein Satz, der nicht gesagt wird.</div>
+      <div class="water"></div>
+      <div class="bot"><b>Unter Wasser — was mitschwingt</b>
+        Vorgeschichte, Beziehungsgeschichte, Angst vor Ablehnung, alte Verletzungen, der
+        eigentliche Wunsch der Figur, die Bedeutung des Symbols, die Frage an die Lesenden.</div>
+    </div>
+    <div class="callout warn">
+      <strong>Konsequenz für die Prüfung:</strong> «Nichts zerreden, sondern verbergen.»
+      Jeder Satz, der eine Bedeutung ausspricht, die man auch zeigen könnte, kostet dich Punkte.
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Die Merkmalsliste</h3>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Merkmal</th><th>Was es konkret heisst</th><th>Woran man es im Text sieht</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Unmittelbarer Einstieg</td>
+            <td>Die Geschichte beginnt mitten im Geschehen («in medias res»). Keine Einleitung, keine Vorstellung der Figuren, keine Ortsbeschreibung vorweg.</td>
+            <td>Erster Satz ist eine Tätigkeit, eine Äusserung oder eine Stimmung. Man weiss noch nicht, wer spricht — und liest trotzdem weiter.</td></tr>
+          <tr><td class="term">Wenige Figuren</td>
+            <td>Eine Hauptfigur, höchstens ein bis zwei Nebenfiguren. Für mehr fehlt der Platz.</td>
+            <td>Alle Figuren sind in zwei Sätzen aufzählbar. Keine Namensliste.</td></tr>
+          <tr><td class="term">Kurzer Zeitraum</td>
+            <td>Oft Minuten bis Stunden, selten mehr als ein Tag. «Momenthaftes Geschehnis».</td>
+            <td>Keine Zeitsprünge über Wochen, keine Lebensgeschichte.</td></tr>
+          <tr><td class="term">Momentaufnahme</td>
+            <td>Ein einzelner, bedeutsamer Augenblick aus einem Leben — ein Ausschnitt, kein Gesamtbild.</td>
+            <td>Man spürt: Das Leben der Figur ging vorher weiter und geht nachher weiter.</td></tr>
+          <tr><td class="term">Alltagskonflikt</td>
+            <td>Durchschnittsmenschen in einer gewöhnlichen Situation, die plötzlich etwas Grundsätzliches sichtbar macht.</td>
+            <td>Kein Weltuntergang, keine grosse Heldentat. Eine kleine Entscheidung mit grosser Bedeutung.</td></tr>
+          <tr><td class="term">Konflikt / Wendepunkt</td>
+            <td>Eine Figur will etwas und bekommt es nicht. Irgendwo kippt etwas — eine Einsicht, eine Entscheidung, ein Satz zu viel.</td>
+            <td>Es gibt eine Stelle, nach der die Figur nicht mehr dieselbe ist.</td></tr>
+          <tr><td class="term">Offener Schluss</td>
+            <td>Der Konflikt wird nicht zwingend aufgelöst. Der Schluss ist kurz, pointiert und lässt eine Frage zurück.</td>
+            <td>Keine Moral, kein «Und so lernte sie, dass …», kein ordentliches Happy End.</td></tr>
+          <tr><td class="term">Andeutung statt Erklärung</td>
+            <td>Leerstellen werden bewusst gelassen. Symbolik und Verschlüsselung tragen die Bedeutung.</td>
+            <td>Man muss beim Lesen etwas selbst ergänzen.</td></tr>
+          <tr><td class="term">Alltagssprache</td>
+            <td>Knappe, schlichte Sprache; Sprache passt zu den Figuren.</td>
+            <td>Keine gehobene Erzählerprosa über einer Jugendlichen am Pausenplatz.</td></tr>
+          <tr><td class="term">Kein retardierendes Moment</td>
+            <td>Die Verzögerung kurz vor dem Ende (wie im klassischen Drama) fehlt — dafür ist schlicht kein Platz.</td>
+            <td>Der Weg zum Wendepunkt ist geradlinig.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Abgrenzung: Kurzgeschichte, Erzählung, Parabel</h3>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th></th><th>Kurzgeschichte</th><th>Erzählung</th><th>Parabel</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Anfang</td><td>unmittelbar, mitten hinein</td><td>darf hinführen, Figuren einführen</td><td>meist knapp, bildhaft</td></tr>
+          <tr><td class="term">Umfang der Handlung</td><td>ein Moment</td><td>darf längere Zeiträume umfassen</td><td>ein Beispielfall</td></tr>
+          <tr><td class="term">Schluss</td><td>offen, pointiert</td><td>offen oder geschlossen</td><td>Übertragung auf eine allgemeine Lehre</td></tr>
+          <tr><td class="term">Ziel</td><td>Nachdenken auslösen</td><td>unterhalten, Spannung</td><td>eine Erkenntnis vermitteln (Bildebene → Sachebene)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Die <b>Erzählung</b> ist die weitere Gattung: Spannung und Emotionen stehen im Vordergrund,
+      die Lesenden sollen unterhalten werden. Die Kurzgeschichte ist die strengere, verdichtete
+      Form davon. Alles, was für die Erzählung gilt (Spannungsbogen, Figurenkonstellation,
+      Erzählperspektive, Darstellungsformen), gilt auch für die Kurzgeschichte — nur radikal
+      zusammengezogen.</p>
+    <div class="callout tip">
+      <strong>Elemente einer guten Erzählung</strong> (gelten auch hier):
+      Kreativität · Lebendigkeit der Figuren · Emotionen · bewusst aufgebaute Spannung ·
+      Hauptfigur und Nebenfiguren · roter Faden (ein Hauptthema zieht sich durch).
+    </div>
+  </div>
+</section>
+
+<section id="show">
+  <h2>2 · Show, don't tell</h2>
+  <p class="section-sub">Schreibtechnik Nr. 1 — die wichtigste Einzeltechnik für deine Note.</p>
+
+  <div class="card">
+    <h3>Das Prinzip</h3>
+    <p>Bei diesem Trick der Erzählkunst geht es darum, das Erzählte mittels sprachlicher Bilder
+      zu <b>zeigen</b> (show), statt es zu <b>erklären</b> (tell). Ziel ist ein Kopfkino: Die
+      Lesenden sollen sich ein eigenes Bild machen. Eine Szene wird so lebendig und konkret wie
+      möglich erzählt, um einen bestimmten Effekt zu erzeugen.</p>
+    <div class="tt">
+      <div class="t"><b>Tell</b>Ich verliess das Café und trat hinaus auf die nasse Strasse.</div>
+      <div class="s"><b>Show</b>Sobald ich die Türklinke gedrückt hatte, schlug mir ein rauer Wind
+        eiskalte Regentropfen ins Gesicht. Die ganze Wärme, die sich tief unter meinen Mantel
+        zurückzog, war nach wenigen Schritten verflogen.</div>
+    </div>
+    <p>Der Unterschied: Das erste Beispiel <em>informiert</em>, das zweite <em>versetzt dich hinein</em>.
+      Nur beim zweiten spürst du die Kälte — und nur dort willst du wissen, wohin die Figur geht.</p>
+  </div>
+
+  <div class="card">
+    <h3>2.1 Sinneseindrücke und Vergleiche</h3>
+    <p>Fühle dich selbst in die Szene ein, als wärst du mit allen Sinnen dort. Lass deine Figuren
+      <b>riechen, schmecken, fühlen, tasten</b>. Sehen zu lassen fällt den meisten leicht — die
+      anderen Sinne werden viel zu selten bedient.</p>
+    <h4>Verben des Intellekts streichen</h4>
+    <p>Lass wenn immer möglich weg: <em>denken, wissen, verstehen, realisieren, glauben, möchten,
+      erinnern, ausdenken, imaginieren, wollen</em>. Ersetze sie durch spezifische Beschreibungen
+      der sensorischen Welt. Ungewöhnliche Vergleiche sind erlaubt und erwünscht — erst dadurch
+      werden sinnliche Erfahrungen für die Lesenden erfahrbar.</p>
+    <div class="tt">
+      <div class="t"><b>Tell</b>Der Pullover war rau und abstossend.</div>
+      <div class="s"><b>Show</b>Der Pullover fühlte sich an wie die rauen Borsten eines Schweins
+        und er roch entsprechend.</div>
+    </div>
+    <div class="tt">
+      <div class="t"><b>Tell</b>Das Croissant schmeckte lecker.</div>
+      <div class="s"><b>Show</b>Die Blätterteigschichten splitterten zwischen den Zähnen, Butter
+        legte sich warm auf die Zunge, und an den Fingern blieben Krümel kleben, die nach
+        geröstetem Mehl rochen.</div>
+    </div>
+    <div class="callout warn">
+      <strong>Falle:</strong> «Show» heisst nicht «mehr Adjektive». <em>Das wunderschöne, köstliche,
+      himmlische Croissant</em> ist immer noch Tell — nur mit Dekoration. Show arbeitet mit
+      <b>konkreten Wahrnehmungen</b> und <b>Verben</b>, nicht mit Wertungen.
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>2.2 Konkret werden</h3>
+    <p>Benutze Wörter, die die Sache, den Sachverhalt oder die Person so genau wie möglich
+      beschreiben. Nicht «der Hund», sondern «die Bulldogge». Nicht «Blume», sondern «die
+      dunkelrote Rose» oder «der Strauss Veilchen». In der Wahl des konkreten Wortes steckt
+      oft eine Information, die du sonst mühsam erklären müsstest.</p>
+    <div class="tt">
+      <div class="t"><b>Tell</b>Der Influencer posierte vor einem Auto, das seine Aufmerksamkeit
+        erregt hatte.</div>
+      <div class="s"><b>Show</b>Der junge Influencer lehnte lässig an einem glänzend schwarzen
+        Lamborghini Aventador. Mit einer Hand rückte er seine Sonnenbrille zurecht, während er
+        mit der anderen sein Smartphone hochhielt und Selfie um Selfie schoss.</div>
+    </div>
+    <p>Die Konkretion ersetzt ganze Erklärsätze: «teures Auto», «der Influencer will angeben»,
+      «es geht ihm um das Bild, nicht um das Auto» — all das steht nun implizit da.</p>
+  </div>
+
+  <div class="card">
+    <h3>2.3 Indirekte Charakterisierung</h3>
+    <p>Charakterisiere Figuren über <b>Handlungen</b> und <b>direkte Rede</b>. Schreibe nicht
+      «Adele war schlampig gekleidet und faul». Verwebe die Beschreibung mit einer Handlung:
+      ausgelatschte Sandalen, schlabbrige Jogginghosen, träge Bewegungen, ein gelangweilter
+      Gesichtsausdruck, als sie die Beine auf den Sofatisch legt.</p>
+    <p>So können die Lesenden selbst denken, wie Adele drauf ist — sie bekommen es nicht fertig
+      interpretiert vorgelegt. Vielleicht findet die Leserin Adeles Jogginghosen grässlich.
+      Vielleicht trägt sie am liebsten genau die gleichen und identifiziert sich sofort. Das
+      kannst du als Autorin nicht wissen — aber du kannst durch ein schlaues Netz an Anspielungen
+      durchscheinen lassen, ob und wie fest man sich mit ihr identifizieren sollte.</p>
+    <div class="tt">
+      <div class="t"><b>Tell</b>Adele hatte die letzte Lektion verpasst und musste deshalb bei
+        Tim um die Unterrichtsmaterialien bitten.</div>
+      <div class="s"><b>Show</b>Adele schlurfte mit ihren ausgelatschten Sandalen zu Tims Tisch.
+        «Hey Tim, kannst du mir die Unterlagen von gestern schicken? Ich war nicht da», murmelte
+        sie und gähnte dabei. Ohne seine Antwort abzuwarten, zog sie ihr Handy aus der Tasche
+        und scrollte gelangweilt durch die Nachrichten.</div>
+    </div>
+    <div class="callout tip">
+      <strong>Merksatz:</strong> Äussere Merkmale (Alter, Name, Aussehen, Beruf) und innere
+      Wesensmerkmale (Denkweise, Charakter, Wünsche) sollen nach und nach «enthüllt» werden —
+      nicht in einem Steckbriefabsatz abgeladen und nicht mit Adjektiven wie «schlau, mutig,
+      hinterhältig» etikettiert.
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>2.4 Die Grenze von Show</h3>
+    <p>Show braucht mehr Platz als Tell und ist fast immer an die sensorische Welt einer Person
+      geknüpft. Deshalb <b>müssen</b> einige Passagen im Tell-Stil erzählt werden — vor allem,
+      um längere Zeitabschnitte zu überbrücken. Nicht alles muss gezeigt werden; manchmal ist
+      es angebracht, Dinge einfach zu erklären.</p>
+    <div class="callout">
+      <strong>Faustregel für die Prüfung:</strong> Show für alles, was <em>Bedeutung</em> trägt
+      (Wendepunkt, Beziehung, Gefühl, Symbol). Tell für Übergänge («Zwei Stunden später …»).
+      Wenn du bei begrenzter Zeit wählen musst: Zeige den Moment, in dem etwas kippt.
+    </div>
+  </div>
+</section>
+
+<section id="perspektive">
+  <h2>3 · Erzählperspektiven</h2>
+  <p class="section-sub">Wer erzählt — und wie viel weiss diese Instanz?</p>
+
+  <div class="card">
+    <h3>Die drei Perspektiven</h3>
+    <p>Die Erzählperspektive beschreibt die grundsätzliche Erzählsituation: wie sich Erzähler
+      und Figuren zueinander verhalten. Die Kurzformel mit dem Grössenzeichen ist das, was du
+      in der Prüfung abrufen musst.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Perspektive</th><th>Beschreibung</th><th>Formel</th><th>Erkennungszeichen</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Personales Erzählen</td>
+            <td>Der Erzähler ist Bestandteil der Handlung. Er weiss so viel wie eine der Figuren
+              und schlüpft in deren Haut. Er schaut entweder von aussen auf die Figur oder
+              übernimmt ihre Ich-Sicht.</td>
+            <td><b>Erzähler = Figur</b></td>
+            <td>Innensicht genau einer Figur. Über die anderen erfährt man nur, was diese Figur
+              sehen und hören kann. Häufig direkte Rede und erlebte Rede.</td></tr>
+          <tr><td class="term">Auktoriales Erzählen</td>
+            <td>Der Erzähler steht ausserhalb der Handlung, weiss aber über alle Figuren alles
+              (Innensicht). Er kennt bereits den Lauf der Handlung und die Gedanken aller Figuren.</td>
+            <td><b>Erzähler &gt; Figuren</b></td>
+            <td>Der Erzähler wechselt zwischen Köpfen, kommentiert, deutet voraus
+              («Er ahnte nicht, dass …»).</td></tr>
+          <tr><td class="term">Neutrales Erzählen</td>
+            <td>Der Erzähler tritt in der Erzählung nicht in Erscheinung. Er weiss weniger als
+              die Figuren und berichtet nur, was er sehen und hören kann.</td>
+            <td><b>Erzähler &lt; Figuren</b></td>
+            <td>Reine Aussensicht wie eine Kamera. Keine Gedanken, keine Gefühle, keine Wertung.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Ich-Form oder Er-/Sie-Form?</h3>
+    <p>Davon getrennt zu halten ist die Frage der <b>Erzählform</b>:</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Form</th><th>Beschreibung</th><th>Beispiel</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Ich-Erzählung</td>
+            <td>Die Hauptfigur erzählt die Geschichte aus ihrer Perspektive. Sie ist gleichzeitig
+              Erzählerin und handelnde Figur.</td>
+            <td>«Ich konnte es einfach nicht mehr aushalten, zu sehr fühlte ich mich gedemütigt …»</td></tr>
+          <tr><td class="term">Er-/Sie-Erzählung</td>
+            <td>Der Erzähler schildert, was die Figuren tun, wie sie sind und wie sie sich fühlen.
+              Er steht ausserhalb der Geschichte.</td>
+            <td>«Anna konnte es einfach nicht mehr aushalten, zu sehr fühlte sie sich gedemütigt …»</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>Typische Verwechslung:</strong> «Ich-Form» ist <em>keine</em> Perspektive, sondern
+      eine Form. Eine Ich-Erzählung ist fast immer personal — aber eine personale Erzählung kann
+      genauso gut in der Er-/Sie-Form stehen. Umgekehrt ist nicht jede Er-Form auktorial:
+      Entscheidend ist, <b>wie viel der Erzähler weiss</b>, nicht welches Pronomen dasteht.
+    </div>
+    <div class="callout tip">
+      <strong>Empfehlung für deine eigene Kurzgeschichte:</strong> personales Erzählen aus Sicht
+      der Hauptfigur, 3. Person, Präteritum. Das erlaubt dir erlebte Rede, hält die Innensicht
+      bei einer Figur (Merkmal: wenige Figuren) und verhindert, dass du aus Versehen alles
+      erklärst, was ein auktorialer Erzähler wissen dürfte.
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Analysebeispiel: Stefan Zweig, «Angst» (1925)</h3>
+    <p>Perspektive: <b>personales Erzählen</b> aus Irenes Sicht, Er-/Sie-Form. Wir sind durchgehend
+      in ihrem Kopf, von der Erpresserin erfahren wir nur, was Irene wahrnimmt.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Textstelle</th><th>Darstellungsform</th></tr></thead>
+        <tbody>
+          <tr><td>Da rührte sie jemand an der Schulter. Sie wandte sich um.</td><td class="term">Erzählerbericht</td></tr>
+          <tr><td>«Was … was wollen Sie denn schon wieder?»</td><td class="term">Direkte Rede</td></tr>
+          <tr><td>… stammelte sie tödlich erschreckt, als sie plötzlich das verhasste Gesicht sah …</td><td class="term">Erzählerbericht</td></tr>
+          <tr><td>Sie hatte sich doch vorgenommen, diese Frau nicht mehr zu erkennen … Jetzt war es zu spät.</td><td class="term">Erlebte Rede</td></tr>
+          <tr><td>«Ich warte schon eine halbe Stunde hier auf Sie, Frau Wagner.»</td><td class="term">Direkte Rede</td></tr>
+          <tr><td>Irene zuckte zusammen, als sie ihren Namen hörte.</td><td class="term">Erzählerbericht</td></tr>
+          <tr><td>Die Person wusste ihren Namen, ihre Wohnung. Jetzt war alles verloren, sie ihr rettungslos ausgeliefert.</td><td class="term">Erlebte Rede</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Woran man die erlebte Rede hier erkennt: Das Wörtchen «doch», das wertende «rettungslos»
+      und das «Jetzt» gehören <em>Irene</em>, nicht einem neutralen Erzähler — obwohl 3. Person
+      und Präteritum dastehen.</p>
+  </div>
+</section>
+
+<section id="darstellungsformen">
+  <h2>4 · Darstellungsformen</h2>
+  <p class="section-sub">Schreibtechnik Nr. 2 — die sieben Arten, wie etwas im Text dargeboten wird.</p>
+
+  <div class="card">
+    <h3>Die Grundeinteilung</h3>
+    <p>Alle Geschichten müssen entweder von einem <b>Erzähler</b> oder von einer <b>Figur</b>
+      erzählt werden. Deswegen lassen sich alle Darstellungsformen in zwei Lager teilen:
+      <b>Erzählerrede</b> und <b>Figurenrede</b>. In längeren Texten kommen sie in stetem
+      Wechsel vor — das macht die Lektüre abwechslungsreich und spannend.</p>
+    <div class="grid2">
+      <div>
+        <h4>Erzählerrede</h4>
+        <ul class="clean">
+          <li><b>Erzählerbericht</b></li>
+          <li><b>Beschreibung / Charakterisierung</b></li>
+          <li><b>Erzählerkommentar</b></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Figurenrede</h4>
+        <ul class="clean">
+          <li><b>Direkte Rede (Dialog)</b></li>
+          <li><b>Indirekte Rede</b></li>
+          <li><b>Erlebte Rede</b></li>
+          <li><b>Innerer Monolog</b> (Sonderform: Bewusstseinsstrom)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>4.1 Erzählerrede</h3>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><b>Erzählerbericht</b> — jener Teil, in dem
+        der Erzähler den Fortgang der Handlung schildert und auch davon berichtet, was im Innern
+        der Figuren vor sich geht: was sie wahrnehmen, empfinden, fühlen und denken. Der
+        Erzählerbericht ist die «normale» Darbietung der Erzählhandlung.<br>
+        <em>Beispiel: «Zwischen den Bäumen hindurch sah ich Monikas gelbe Regenjacke. Ich hatte
+        Wasser für den Kaffee aufgesetzt, als sie mich rief.»</em></div></div>
+      <div class="step"><div class="n">2</div><div><b>Beschreibung / Charakterisierung</b> — der
+        Erzähler unterbricht seinen Bericht, um den Schauplatz oder einzelne Figuren zu
+        beschreiben.<br>
+        <em>Beispiel: «Der Wald war dicht hier und der Boden mit Fallholz bedeckt.»</em></div></div>
+      <div class="step"><div class="n">3</div><div><b>Erzählerkommentar</b> — der Erzähler
+        erläutert und kommentiert das Geschehen. Kommentare sind Meinungen und Einwände des
+        Erzählers bezüglich der Handlung.<br>
+        <em>Beispiel: «Natürlich war das eine Dummheit, aber das erkannte damals niemand.»</em></div></div>
+    </div>
+    <div class="callout warn">
+      <strong>Die schwierige Abgrenzung:</strong> Da nicht immer klar ist, ob der Erzähler seine
+      eigenen Einschätzungen oder jene einer Figur mitteilt (personales Erzählen), lässt sich der
+      Erzählerkommentar manchmal kaum von der <b>erlebten Rede</b> unterscheiden.
+      <br>Entscheidungshilfe: Stammt die Wertung aus dem Weltwissen des Erzählers, ist es ein
+      Kommentar. Könnte die Figur den Satz selbst gedacht haben, ist es erlebte Rede.
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>4.2 Figurenrede</h3>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Form</th><th>Definition</th><th>Formale Kennzeichen</th><th>Beispiel</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Direkte Rede (Dialog)</td>
+            <td>Der Erzähler gibt die Äusserungen einer Figur wörtlich wieder — oft ein Zeichen
+              für personales Erzählen. Sprechen mehrere Personen miteinander, entsteht ein Dialog.</td>
+            <td>Anführungszeichen (in der modernen Prosa oft ohne); Redebegleitsatz</td>
+            <td>«Still», sagte Monika leise, als ich näher kam.</td></tr>
+          <tr><td class="term">Indirekte Rede</td>
+            <td>Der Erzähler berichtet von Äusserungen oder Gedanken einer Figur, die mehr oder
+              weniger wörtlich wiedergegeben werden. Liegt auch vor, wenn eine Figur berichtet,
+              was eine andere gesagt hat.</td>
+            <td>ohne Anführungszeichen; <b>Konjunktiv I</b> (ersatzweise II)</td>
+            <td>Sandra erzählte, sie sei schon viermal in Schweden gewesen, sie habe im
+              Reisesektor gearbeitet und sie liebe den Norden.</td></tr>
+          <tr><td class="term">Erlebte Rede</td>
+            <td>Der Erzähler gibt Gedanken einer Figur aus deren Perspektive wieder. Durch die
+              Er-Form tritt der Erzähler weitgehend hinter die Figur zurück: Die Figur nimmt die
+              Rolle des Erzählers ein bzw. der Erzähler versetzt sich in sie hinein.</td>
+            <td><b>3. Person, Präteritum</b>; kein Redebegleitsatz, keine Anführungszeichen;
+              oft Fragen, Ausrufe, Partikeln («doch», «ja», «wohl»)</td>
+            <td>Warum hatte sie schon wieder genickt? Jetzt war es zu spät.</td></tr>
+          <tr><td class="term">Innerer Monolog</td>
+            <td>Wortwörtliches Selbstgespräch, ein stummer Dialog der Figur mit sich selbst.
+              Gedanken und Gefühle erscheinen ohne das Dazwischentreten eines Erzählers.</td>
+            <td><b>1. Person, Präsens</b></td>
+            <td>Eigentlich möchte ich jetzt gar nicht hier sein. Unglaublich, diese ungeheure
+              Anspannung. Wie soll ich das nur aushalten? Sollte ich wieder gehen?</td></tr>
+          <tr><td class="term">Bewusstseinsstrom</td>
+            <td>Steigerung des inneren Monologs: Die Regeln des konventionellen Satzbaus lösen
+              sich auf, Gedanken fliessen ungefiltert.</td>
+            <td>Satzfragmente, fehlende Interpunktion, Assoziationssprünge</td>
+            <td>und warum jetzt das immer dasselbe warum sagt sie nichts der Zug der Lärm
+              Mutter hätte gesagt</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Die Prüfungsfrage schlechthin: erlebte Rede oder innerer Monolog?</h4>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th></th><th>Erlebte Rede</th><th>Innerer Monolog</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Person</td><td>3. Person («sie», «er»)</td><td>1. Person («ich»)</td></tr>
+          <tr><td class="term">Tempus</td><td>Präteritum</td><td>Präsens</td></tr>
+          <tr><td class="term">Erzähler</td><td>noch schwach spürbar, tritt zurück</td><td>vollständig verschwunden</td></tr>
+          <tr><td class="term">Satzprobe</td><td>«War noch Hilfe?» (Kafka, «Der Prozess»)</td><td>«Wie soll ich das nur aushalten?»</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout quote">
+      «Wer war es? Ein Freund? Ein guter Mensch? Einer, der teilnahm? Einer, der helfen wollte?
+      War es ein Einzelner? Waren es alle? War noch Hilfe? […] Wo war der Richter, den er nie
+      gesehen hatte? Wo war das hohe Gericht, bis zu dem er nie gekommen war?»
+      — Franz Kafka, «Der Prozess» (erlebte Rede)
+    </div>
+    <p>Die Fragen sind eindeutig die Gedanken der Figur — aber sie stehen in der 3. Person und im
+      Präteritum. Genau das ist erlebte Rede.</p>
+  </div>
+
+  <div class="card">
+    <h3>Musterbeispiel mit Wechsel der Darstellungsformen</h3>
+    <p>Thema: <em>Timmy wartete wie jeden Tag ungeduldig auf den Postboten. Heute aber …</em></p>
+    <div class="callout">
+      Heute aber hielt vor dem Haus ein rotes Fahrrad. Die Frau, die abstieg, trug eine viel zu
+      grosse Regenjacke. Unter ihrem Helm klebten ihr nasse Haarsträhnen an der Stirn.<br><br>
+      Wo blieb denn Herr Keller? Hoffentlich hatte er das Päckchen von Oma nicht vergessen.<br><br>
+      Die Frau zog ein kleines Paket aus ihrer Tasche. «Bist du Timmy? Das hier ist für dich.»<br><br>
+      Timmy erkannte sofort Omas krakelige Schrift. Er riss das Paket auf. Obenauf lag eine Karte.
+      «Alles Gute zum Geburtstag! Die Guetzli sind zum Teilen.»<br><br>
+      Er sah zur Postbotin hoch. «Möchten Sie eins?»
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Darstellungsform</th><th>Beleg aus dem Text</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Erzählerbericht</td><td>Timmy riss das Paket auf.</td></tr>
+          <tr><td class="term">Beschreibung</td><td>Die Frau trug eine viel zu grosse Regenjacke, unter dem Helm klebten nasse Haarsträhnen.</td></tr>
+          <tr><td class="term">Erlebte Rede</td><td>Wo blieb denn Herr Keller? Hoffentlich hatte er das Päckchen von Oma nicht vergessen.</td></tr>
+          <tr><td class="term">Direkte Rede</td><td>«Bist du Timmy? Das hier ist für dich.»</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout tip">
+      <strong>So gehst du in der Prüfung vor,</strong> wenn du «mindestens vier Darstellungsformen»
+      einbauen sollst: Plane sie <em>vorher</em> ein. Erzählerbericht ergibt sich von selbst,
+      direkte Rede über den Dialog, erlebte Rede über eine Frage im Kopf der Figur, Beschreibung
+      über ein konkretes Detail am Gegenüber. Danach kurz markieren, ob wirklich alle vier
+      vorkommen.
+    </div>
+  </div>
+</section>
+
+<section id="modus">
+  <h2>5 · Indirekte Rede und Modus</h2>
+  <p class="section-sub">Wie du mit einer Verbform zeigst, was der Erzähler vom Gesagten hält.</p>
+
+  <div class="card">
+    <h3>Die Formen</h3>
+    <p>Der <b>Modus</b> eines Verbs zeigt an, ob du das Gesagte für wirklich oder nur für möglich
+      hältst:</p>
+    <ul class="clean">
+      <li><b>Wirklichkeitsform</b> = Indikativ</li>
+      <li><b>Möglichkeitsformen</b> = Konjunktiv I und Konjunktiv II</li>
+    </ul>
+    <p>Normalerweise verwendet man <b>Konjunktiv I</b>, um die indirekte Rede zu bilden. Man
+      weicht auf <b>Konjunktiv II</b> aus, falls sich die Form des Konjunktivs I nicht vom
+      Indikativ unterscheidet.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Stufe</th><th>Satz</th><th>Form</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Direkte Rede</td><td>Sie sagen: «Wir kommen später.»</td><td>Indikativ</td></tr>
+          <tr><td class="term">Indirekte Rede, Versuch 1</td><td>Sie sagen, sie <b>kommen</b> später.</td><td>Konjunktiv I — nicht vom Indikativ unterscheidbar</td></tr>
+          <tr><td class="term">Indirekte Rede, Lösung</td><td>Sie sagen, sie <b>kämen</b> später.</td><td>Ausweichen auf Konjunktiv II</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Warum überhaupt Konjunktiv?</h3>
+    <p>In der Alltagssprache verwenden wir die indirekte Rede häufig im Indikativ. In der
+      geschriebenen und gehobenen Sprache sollten wir den Konjunktiv benützen. Der Grund ist
+      die <b>Haltung</b>, die mittransportiert wird:</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Satz</th><th>Modus</th><th>Was mitschwingt</th></tr></thead>
+        <tbody>
+          <tr><td>Walter sagt, dass er krank <b>ist</b>. / Walter sagt, er <b>ist</b> krank.</td>
+            <td>Indikativ</td>
+            <td>Man könnte schliessen, dass wir dem Sprecher <b>glauben</b> bzw. zustimmen.</td></tr>
+          <tr><td>Walter sagt, dass er krank <b>sei</b>. / Walter sagt, er <b>sei</b> krank.</td>
+            <td>Konjunktiv I</td>
+            <td><b>Neutral</b>: Wir geben nur wieder, was gesagt wurde — egal, ob wir es glauben.
+              Deshalb steht in Nachrichten und Zeitungsartikeln die indirekte Rede immer im Konjunktiv.</td></tr>
+          <tr><td>Walter sagt, er <b>wäre</b> krank.</td>
+            <td>Konjunktiv II (obwohl I möglich wäre)</td>
+            <td><b>Zweifel</b>: Man könnte schliessen, dass wir an der Wahrheit der Aussage zweifeln.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>Wichtig:</strong> Konjunktiv II signalisiert nur dann Zweifel, wenn Konjunktiv I
+      ebenfalls möglich gewesen wäre. Wo Konjunktiv I formgleich mit dem Indikativ ist
+      (<em>kommen → kommen</em>), ist Konjunktiv II die ganz normale, neutrale Ersatzform
+      und bedeutet keinen Zweifel.
+    </div>
+    <div class="callout tip">
+      <strong>Literarische Nutzung:</strong> Genau diesen Unterschied kannst du als Autorin
+      einsetzen. Lässt du eine Figur über das Gesagte einer anderen berichten, verrät allein
+      der Modus, wie sie dazu steht — ohne dass du es erklären musst. Das ist Show, don't tell
+      auf Grammatikebene.
+    </div>
+  </div>
+</section>
+
+<section id="konflikt">
+  <h2>6 · Konflikt</h2>
+  <p class="section-sub">Schreibtechnik Nr. 3 — der Motor der Geschichte.</p>
+
+  <div class="card">
+    <h3>Was ist ein Konflikt?</h3>
+    <p>In Literatur und Film ist ein Konflikt ein <b>Zusammenstoss zwischen zwei gegensätzlichen
+      Kräften</b>, der den Fortgang einer Geschichte bestimmt. Ein Konflikt entsteht, wenn die
+      Hauptfigur entweder mit einem <b>äusseren</b> oder einem <b>inneren</b> Widerstand zu
+      kämpfen hat.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Konfliktart</th><th>Gegensatz</th><th>Beispiel</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Persönlicher Konflikt</td><td>Protagonistin vs. sich selbst</td>
+            <td>Emilia will springen und traut sich nicht; sie will mutig wirken und merkt, dass sie es nur für andere täte.</td></tr>
+          <tr><td class="term">Beziehungskonflikt</td><td>Protagonistin vs. Antagonistin</td>
+            <td>Zwei Freundinnen, von denen die eine für die andere mitentscheidet.</td></tr>
+          <tr><td class="term">Bewertungskonflikt</td><td>Protagonistin vs. Gesellschaft / Moralvorstellungen</td>
+            <td>Eine Figur weicht von dem ab, was ihr Umfeld für richtig hält.</td></tr>
+          <tr><td class="term">Ressourcenkonflikt</td><td>Finanzen, Know-how, Zeit</td>
+            <td>Zu wenig Geld, zu wenig Zeit, fehlendes Wissen im entscheidenden Moment.</td></tr>
+          <tr><td class="term">Äusserer Konflikt</td><td>Protagonistin vs. Übernatürliches / Gottheit / Natur / Technologie</td>
+            <td>Ein Schneesturm, der alles zum Stillstand bringt; ein System, das die Figur nicht versteht.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Warum eine Kurzgeschichte einen Konflikt braucht</h3>
+    <p>Konflikte sind ein literarisches Mittel, das Spannung aufbaut, indem es die Hauptfigur
+      herausfordert und sie zwingt, ihre Werte zu überprüfen. Zwei Gründe:</p>
+    <div class="grid2">
+      <div class="card" style="box-shadow:none;margin:0;">
+        <h4>Er bietet einen Zweck</h4>
+        <p>Wird der Konflikt am Anfang festgelegt und am Ende aufgelöst, bekommt die Geschichte
+          eine Richtung und ein Ziel. Ohne ihn würde sie ohne Anfang, Mitte oder Ende vor sich
+          hindümpeln. <b>Aber:</b> Bei der Kurzgeschichte muss der Konflikt bewusst auch
+          <em>nicht</em> aufgelöst werden — offenes Ende.</p>
+      </div>
+      <div class="card" style="box-shadow:none;margin:0;">
+        <h4>Er hilft bei der Charakterentwicklung</h4>
+        <p>Wird eine Figur mit einer gegnerischen Kraft konfrontiert, offenbaren ihre Handlungen
+          und Gefühle ihre Charaktereigenschaften. So entstehen mehrdimensionale, nachvollziehbare
+          Figuren, <b>ohne dass sie direkt charakterisiert werden müssen</b> — der Konflikt
+          erledigt die indirekte Charakterisierung für dich.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Vorgehen: einen Konflikt konstruieren</h3>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><b>Konfliktart bestimmen.</b> Das Genre gibt
+        oft vor, über welche Art von Konflikt du schreibst.</div></div>
+      <div class="step"><div class="n">2</div><div><b>Wunsch + Hindernis.</b> Entscheide, was
+        deine Figur will, und stelle ihr dann ein Hindernis in den Weg. Ein Konflikt entsteht,
+        wenn die Figur nicht bekommt, was sie will.</div></div>
+      <div class="step"><div class="n">3</div><div><b>Wertekonflikt.</b> Schaffe Figuren, die
+        nicht einfach gut oder böse sind, sondern sich auf interessante Weise widersprechen.
+        Die Werte jeder Figur beeinflussen ihre Entscheidungen und wirken sich auf den
+        Handlungsbogen aus. Hilfsfrage: Mit wem aus deinem Leben bist du einmal aneinandergeraten —
+        was war die Ursache, wie löste es sich auf?</div></div>
+    </div>
+    <div class="callout warn">
+      <strong>Die richtige Grösse treffen:</strong> Der Konflikt darf nicht zu einfach zu lösen
+      sein («Wer hat die Kokosnuss geklaut?»), aber auch nicht zu komplex («Herr T. hat eine
+      Midlife-Crisis»). Überlege dir, <b>was du mit dem Konflikt aussagen willst</b>.
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Entwicklung und Nutzen des Konflikts</h3>
+    <p>Der Konflikt kann sich bereits am Anfang während des «in medias res»-Einstiegs zeigen
+      oder nach und nach im zweiten Akt aufgebaut werden. Bei der Kurzgeschichte <b>fehlt das
+      retardierende Moment</b> — dazu fehlt schlicht der Platz.</p>
+    <h4>Prüffragen zum Nutzen (nach dem Schreiben durchgehen)</h4>
+    <ul class="clean">
+      <li>Was ist das Ergebnis des Konflikts?</li>
+      <li>Wie wurde dieses Ergebnis erzielt? (Durchsetzen · Vermeiden · Nachgeben · Kompromiss finden)</li>
+      <li>Gibt es eine Veränderung?</li>
+      <li>Was haben die Lesenden Neues erfahren?</li>
+      <li>Welche Bedeutung hat der Konflikt für die weitere Handlung?</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Durchgearbeitetes Beispiel</h3>
+    <p><b>Situation:</b> Beim Training steht Emilia auf dem Drei-Meter-Brett. Unten wartet ihre
+      beste Freundin Nora, der sie versprochen hat, heute mit ihr zu springen. Als Emilia
+      hinunterschaut, klammert sie sich am Geländer fest. Hinter ihr wartet schon der nächste
+      Junge. «Komm jetzt, du hast es versprochen!», ruft Nora.</p>
+    <p><b>Konflikt:</b> ein <em>persönlicher</em> Konflikt (Emilia vs. sich selbst), überlagert von
+      einem <em>Beziehungskonflikt</em> (Versprechen gegenüber Nora). Sie möchte ihr Versprechen
+      halten und mutig wirken — gleichzeitig merkt sie, dass sie nur springen würde, weil alle
+      auf sie warten.</p>
+    <p><b>Auflösung:</b> Als Nora noch einmal ruft, dreht Emilia sich um und steigt die Leiter
+      hinunter. Unten sagt sie leise: «Ich wollte mit dir springen. Aber ich hatte Angst, dass
+      du mich auslachst, wenn ich wieder runterkomme.» Nora schweigt kurz. Dann fragt sie:
+      «Wollen wir es zusammen vom Einer versuchen?» Emilia nickt.</p>
+    <p><b>Aussage:</b> Es kann Mut kosten, vor anderen zu seiner Angst zu stehen. Emilia springt
+      am Schluss vom Ein-Meter-Brett — ein Schritt, den sie sich selbst zutraut.</p>
+    <div class="callout tip">
+      <strong>Warum dieses Beispiel funktioniert:</strong> ein Schauplatz, zwei Figuren, wenige
+      Minuten, ein Alltagskonflikt, ein klarer Wendepunkt (das Umdrehen auf der Leiter), eine
+      Veränderung, die nicht ausgesprochen, sondern <em>gehandelt</em> wird — und ein Ende, das
+      nicht alles klärt.
+    </div>
+  </div>
+</section>
+
+<section id="symbole">
+  <h2>7 · Symbole</h2>
+  <p class="section-sub">Schreibtechnik Nr. 4 — Bedeutung zeigen, ohne sie zu erklären.</p>
+
+  <div class="card">
+    <h3>Was ein Symbol ist</h3>
+    <p>Ein Symbol steht für etwas, das über seine eigentliche Bedeutung hinausgeht. Im Unterschied
+      zur <b>Metapher</b> erschliesst sich diese Bedeutung nicht aus der Verbindung zweier Wörter,
+      sondern ist <b>vollkommen vom Kontext abhängig</b>: Mal kann das Wetter, die Eisenbahn oder
+      der Fluss das eine bedeuten, mal etwas anderes.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th></th><th>Metapher</th><th>Symbol</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Bedeutung entsteht durch</td><td>die Wortverbindung selbst («ein Meer aus Tränen»)</td><td>den Kontext der ganzen Geschichte</td></tr>
+          <tr><td class="term">Gültigkeit</td><td>im Satz abgeschlossen</td><td>baut sich über den Text auf, oft durch Wiederholung</td></tr>
+          <tr><td class="term">Eindeutigkeit</td><td>relativ eindeutig</td><td>mehrdeutig, deutungsoffen</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Wozu Symbole? Vier Gründe</h3>
+    <ul class="clean">
+      <li><b>Zeigen statt erklären.</b> Symbole vermitteln komplexe Ideen, ohne eine Menge Worte
+        zu verwenden — sie sind die konsequenteste Form von «show, don't tell».</li>
+      <li><b>Einladung zur Partizipation.</b> Symbolische Passagen sind für die Lesenden besonders
+        interessant, weil sie gefordert sind, die versteckten Bedeutungen zu verstehen.</li>
+      <li><b>Sie verbinden Themen.</b> Bildhafte Sprache und Symbolik ziehen sich wie ein
+        thematisches Bindegewebe durch ein Werk — man denke an die Dingsymbole der Novelle.</li>
+      <li><b>Sie machen Abstraktes sichtbar.</b> Ein komplexes Thema wird in ein visuelles
+        Element übersetzt: Dank des Rings in «Lord of the Rings» muss die korrumpierende,
+        alles verzehrende Natur des Strebens nach absoluter Macht nicht abstrakt erklärt werden.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Symbole finden — Arbeitsbeispiele</h3>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Was gezeigt werden soll</th><th>Mögliche Symbole</th><th>Warum es trägt</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Einsamkeit einer Figur</td>
+            <td>Plüschtier · Parkbank · Schatten · Kerze</td>
+            <td>Jedes Objekt impliziert ein fehlendes Gegenüber: das Plüschtier den Menschen,
+              die leere Bankhälfte die Begleitung, der Schatten die eigene verdoppelte Gestalt.</td></tr>
+          <tr><td class="term">Wohliges Gefühl einer Erinnerung</td>
+            <td>Decke · ausgedruckte Fotos · Sonnenuntergang</td>
+            <td>Wärme, Berührbarkeit und Vergänglichkeit — die Decke macht die Geborgenheit
+              körperlich spürbar, das Papierfoto macht das Vergangene greifbar.</td></tr>
+          <tr><td class="term">Gram über eine Ungerechtigkeit</td>
+            <td>Faust · zerbrochener Spiegel</td>
+            <td>Die Faust ist zurückgehaltene, nicht ausgeführte Gewalt; der zerbrochene Spiegel
+              das beschädigte Selbstbild bzw. das zerstörte Bild der Welt.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <strong>Die wichtigste Regel:</strong> Ein Symbol wird <b>nie erklärt</b>. Sobald im Text
+      steht «Der Schnee stand für seine Unsicherheit», ist es kein Symbol mehr, sondern eine
+      Erläuterung. Einbauen, zwei- bis dreimal sparsam wiederholen, am Schluss variieren —
+      und schweigen.
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Analysebeispiel: Peter Stamm, «Die ganze Nacht»</h3>
+    <p><b>Handlung in einem Satz:</b> Ein Mann wartet in Manhattan während eines Schneesturms
+      stundenlang auf die Ankunft einer Frau, der er etwas Schwieriges sagen will — und als sie
+      um drei Uhr nachts eintrifft, sagt er es nicht.</p>
+
+    <h4>Die Atmosphäre</h4>
+    <p>Am Anfang ist sie angespannt und unruhig: Der Mann wartet nervös und macht sich Gedanken
+      über das bevorstehende Gespräch. Durch den starken Schneefall wirkt die Stadt zunehmend
+      ruhig, verlassen und isoliert. Im Verlauf wird die Stimmung friedlicher und fast gemütlich.
+      Am Ende ist sie ruhig und hoffnungsvoll: Der Schneesturm lässt nach, die Frau ist angekommen.</p>
+
+    <h4>Die symbolische Bedeutung des Schnees</h4>
+    <p>Der Schneefall symbolisiert die Unsicherheit und die inneren Gefühle des Mannes. Der
+      starke Schneesturm steht für seine Nervosität und die Schwierigkeiten in der Beziehung.
+      Genau wie der Schnee den Verkehr zum Stillstand bringt, verhindert auch seine Unsicherheit,
+      dass er das geplante Gespräch führt. Durch die lange Wartezeit beruhigt er sich zunehmend;
+      als die Frau endlich ankommt, lässt auch der Schneefall nach — seine inneren Konflikte
+      werden schwächer. Der Schnee steht damit für die anfängliche Unsicherheit und die spätere
+      innere Ruhe.</p>
+
+    <h4>Die Figurenbeziehung</h4>
+    <p>Die Beziehung wirkt distanziert und unsicher. Obwohl die beiden sich offenbar lieben oder
+      einmal geliebt haben, scheinen sie sich nicht besonders gut zu kennen.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Textstelle</th><th>Mögliche Deutung</th></tr></thead>
+        <tbody>
+          <tr><td>«Es war gut, dass er diesmal nicht zum Flughafen gefahren war.»</td><td>Er möchte eine unangenehme Situation vermeiden.</td></tr>
+          <tr><td>«Er verwarf Sätze, die er sich in den vergangenen Wochen ausgedacht […] hatte.»</td><td>Er plant ein schwieriges Gespräch und ist unsicher, was er sagen soll.</td></tr>
+          <tr><td>«Er wusste, dass sie eine Erklärung verlangen würde.»</td><td>Es gibt ein ungelöstes Problem in der Beziehung.</td></tr>
+          <tr><td>«Sie sagte, sie freue sich auf ihn.»</td><td>Die Frau empfindet noch Zuneigung — und zugleich: indirekte Rede im Konjunktiv I, die Distanz schafft.</td></tr>
+          <tr><td>«Er hatte mit ihr essen gehen wollen.»</td><td>Er möchte Zeit mit ihr verbringen und bemüht sich um sie.</td></tr>
+          <tr><td>«Er […] merkte […], dass er nicht wusste, was sie mochte.»</td><td>Obwohl sie sich nahestehen, kennen sie sich nicht besonders gut.</td></tr>
+          <tr><td>«Als er sie küssen wollte, umarmte sie ihn nur.»</td><td>Die Frau hält emotionalen Abstand.</td></tr>
+          <tr><td>«Was ist es denn so Dringendes, worüber du mit mir sprechen willst?»</td><td>Die Frau weiss, dass ein wichtiges Gespräch bevorsteht.</td></tr>
+          <tr><td>«Ich liebe Schnee.»</td><td>Er weicht der Frage aus und vermeidet das schwierige Thema.</td></tr>
+          <tr><td>«Ich bin froh, dass du da bist.»</td><td>Er empfindet Zuneigung und will den gemeinsamen Moment nicht zerstören.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout tip">
+      <strong>Was du von diesem Text für die eigene Geschichte lernst:</strong> Die ganze
+      Bedeutung liegt in zwei Antworten, die nicht gegeben werden. Der Text erklärt nie, worum
+      es geht — das Eisbergprinzip in Reinform. Und das Wetter erledigt die gesamte
+      Gefühlsbeschreibung, ohne dass ein einziges Gefühlswort fällt.
+    </div>
+  </div>
+</section>
+
+<section id="aufbau">
+  <h2>8 · Aufbau, Zeitgestaltung, Figuren, Sprache</h2>
+  <p class="section-sub">Das handwerkliche Gerüst, das unter jeder erzählenden Textsorte liegt.</p>
+
+  <div class="card">
+    <h3>8.1 Spannungsaufbau</h3>
+    <p>Der Aufbau ist auf einen <b>Höhepunkt</b> oder <b>Wendepunkt</b> hin angelegt. Wie in einem
+      Krimi sollen die Lesenden in Spannung gehalten werden. Der Höhepunkt muss aber nicht aus
+      «Action» bestehen — es kann auch eine neue Idee oder eine unerwartete Entwicklung sein.</p>
+    <div class="arc">
+      <div class="akt"><div class="no">1<small>Anfang</small></div>
+        <div><b>Kurz, direkt, spannend.</b> In der Kurzgeschichte: unmittelbarer Einstieg mitten
+          in Tätigkeit, Äusserung, Stimmung oder Situation. Keine Vorstellung der Figuren.</div></div>
+      <div class="akt"><div class="no">2<small>Entwicklung</small></div>
+        <div><b>Spannungsaufbau.</b> Nach und nach erfährt man mehr, die Handlung entwickelt sich,
+          es kann zu ersten Überraschungen kommen. Hier wird der Konflikt sichtbar oder schärft sich.</div></div>
+      <div class="akt"><div class="no">3<small>Höhepunkt</small></div>
+        <div><b>Die Entwicklung endet in einem Höhepunkt</b>, der auch ein Wendepunkt sein kann.
+          In der Kurzgeschichte oft eine kleine Entscheidung, eine Geste, ein Satz.</div></div>
+      <div class="akt"><div class="no">4<small>Schluss</small></div>
+        <div><b>Meist sehr kurz.</b> Die Erzählung kann offen oder geschlossen enden — die
+          Kurzgeschichte endet in der Regel <b>offen</b>, aber pointiert.</div></div>
+    </div>
+    <div class="callout warn">
+      <strong>Häufigster Strukturfehler:</strong> zu lange Entwicklung, zu später Höhepunkt. Wenn
+      dir die Zeit ausgeht, bleibt der Wendepunkt ungeschrieben — und ohne Wendepunkt ist es
+      keine Kurzgeschichte. Setze den Wendepunkt spätestens nach zwei Dritteln deines geplanten
+      Umfangs.
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>8.2 Zeitgestaltung</h3>
+    <p>Eine Geschichte kann in der Abfolge der Ereignisse, also <b>chronologisch</b>, erzählt
+      werden. Es lassen sich aber auch Rückblenden und Vorausdeutungen einbauen.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Technik</th><th>Was passiert</th><th>Beispiel</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Chronologisches Erzählen</td>
+            <td>Die Handlung folgt dem zeitlichen Ablauf der Ereignisse.</td>
+            <td>«Wir trafen um 22 Uhr ein, gingen sofort zum vereinbarten Treffpunkt und besprachen die weiteren Schritte …»</td></tr>
+          <tr><td class="term">Rückblende</td>
+            <td>Die chronologische Erzählung wird unterbrochen; ein Ereignis von früher wird erzählt.</td>
+            <td>«Nun war von Marc weit und breit nichts zu sehen. <em>Bei der Planung vor zwei Wochen hatten wir abgemacht, dass auch er mitmachen würde.</em> Wir warteten noch zehn Minuten, dann ging es ohne ihn los …»</td></tr>
+          <tr><td class="term">Vorausdeutung</td>
+            <td>Ein Ereignis, das später stattfindet oder stattfinden könnte, wird erwähnt.</td>
+            <td>«Wir kontrollierten nochmals das Material und waren alle sehr nervös, <em>doch am Schluss sollte sich das Risiko gelohnt haben.</em> Langsam begannen wir, die ersten Meter der Fassade zu erklettern …»</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout">
+      <strong>In der Kurzgeschichte sparsam einsetzen.</strong> Eine Vorgeschichte gehört
+      höchstens in eine knappe Andeutung — sie ist Teil des Eisbergs unter Wasser. Eine
+      ausgebaute Rückblende frisst Platz und zerstört die Momenthaftigkeit. Vorausdeutungen
+      nehmen dem offenen Schluss seine Wirkung.
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>8.3 Figurenkonstellation</h3>
+    <p>Das Zusammenspiel von Haupt- und Nebenfiguren nennt man <b>Figurenkonstellation</b>. Die
+      Hauptfigur wird in der Regel genauer beschrieben, Nebenfiguren werden oft nur umrissen.</p>
+    <div class="grid2">
+      <div>
+        <h4>Äusserliche Merkmale</h4>
+        <ul class="clean"><li>Alter</li><li>Name</li><li>Geschlecht</li><li>Aussehen</li><li>Beruf / Lebensumfeld</li></ul>
+      </div>
+      <div>
+        <h4>Innere Wesensmerkmale</h4>
+        <ul class="clean"><li>Denkweise</li><li>Charakter</li><li>Ideen</li><li>Wünsche</li><li>(Un-)Zufriedenheit</li></ul>
+      </div>
+    </div>
+    <p>Beides soll <b>nach und nach enthüllt</b> werden — genau das macht die Hauptfigur für die
+      Lesenden interessant. Dabei gilt: Das Wesen der Figuren wird nicht einfach mit Adjektiven
+      beschrieben (schlau, mutig, hinterhältig), sondern über bestimmte <b>Handlungen und
+      Situationen</b> dargestellt, aus denen auf die Eigenschaften geschlossen werden kann.</p>
+  </div>
+
+  <div class="card">
+    <h3>8.4 Sprachliche Gestaltung</h3>
+    <p>Bei einer Erzählung ist — im Gegensatz zum Sachtext — Kreativität gefragt; die Freiheit ist
+      relativ gross. Ein paar Regeln lassen sich dennoch definieren:</p>
+    <ul class="clean">
+      <li><b>Grundregel:</b> Sprache und Stil müssen zur Geschichte und zu den Personen passen.</li>
+      <li>Eine Geschichte, die im realen Leben spielt, braucht eine andere Sprache als eine reine
+        Fantasiegeschichte. Ein zehnjähriges Kind spricht anders als seine fünfundsiebzigjährige
+        Grossmutter; der zwanzigjährige Sohn hat nicht den gleichen Wortschatz wie seine Eltern.</li>
+      <li>Die Sprache muss <b>lebendig und anschaulich</b> wirken: passende Verben, Nomen und
+        Adjektive, direkte und indirekte Rede, Abwechslung im Satzbau (kurze und lange Sätze,
+        Ellipsen).</li>
+      <li>Passend zur Situation und zu den Personen können kreative Sprachmittel eingebaut werden:
+        alltagssprachliche Wendungen, rhetorische Fragen, Sprachbilder (Metaphern), Steigerungen,
+        Vergleiche, Ironie, Personifizierungen.</li>
+    </ul>
+    <div class="callout tip">
+      <strong>Dialog-Handwerk:</strong> Kurze, natürliche Sätze, Unterbrechungen und Pausen,
+      keine langen Erklärungen. Figuren reden aneinander vorbei, weichen aus, haken nach. Gesten
+      und fehlender Blickkontakt zeigen die Spannung — nicht der Erzähler.
+    </div>
+  </div>
+</section>
+
+<section id="schreibplan">
+  <h2>9 · Der Schreibplan</h2>
+  <p class="section-sub">Vom leeren Blatt zur fertigen Geschichte — das Gerüst, das du in der Prüfung in zehn Minuten füllst.</p>
+
+  <div class="card">
+    <h3>Die Rubriken</h3>
+    <p>Der Schreibplan ist keine Pflichtübung, sondern deine Versicherung gegen Blackouts und
+      Strukturfehler. Jede Rubrik entspricht einem Bewertungskriterium.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Rubrik</th><th>Leitfragen</th><th>Worauf es ankommt</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Ideenfindung</td>
+            <td>Beschreibe die Idee in <b>einem Satz</b>. Formuliere dazu eine <b>Problemfrage</b>,
+              auf die deine Geschichte eine Antwort geben soll.</td>
+            <td>Wenn die Idee nicht in einen Satz passt, ist sie zu gross für eine Kurzgeschichte.</td></tr>
+          <tr><td class="term">Figuren (1–2)</td>
+            <td>Name · Geschlecht · Alter · Aussehen · Lebensumfeld (Familie, Beruf) ·
+              (Un-)Zufriedenheit · Sprache · Wen repräsentiert diese Figur?</td>
+            <td>Das meiste davon kommt nie in den Text — es gehört unter die Wasseroberfläche.
+              «Wen repräsentiert die Figur?» liefert dir die Allgemeingültigkeit.</td></tr>
+          <tr><td class="term">Konflikt</td>
+            <td>Problem/Ziel Figur 1 · Problem/Ziel Figur 2 · Verlauf des Konflikts — Ende</td>
+            <td>Beide Figuren brauchen ein <em>nachvollziehbares</em> Ziel. Keine Bösewichte.</td></tr>
+          <tr><td class="term">Momenthaftes Geschehnis</td>
+            <td>Welcher einzelne Moment wird erzählt?</td>
+            <td>Ein Schauplatz, wenige Minuten, geradliniger Verlauf.</td></tr>
+          <tr><td class="term">Sinnbild / Symbolik</td>
+            <td>Welcher Gegenstand oder welche Handlung hat symbolische Bedeutung?</td>
+            <td>Lieber eine wiederkehrende <em>Geste</em> als ein dekoratives Objekt.</td></tr>
+          <tr><td class="term">Dialog</td>
+            <td>Worüber wird geredet? Gelingt die Kommunikation? Wie wird geredet?</td>
+            <td>Die spannendste Antwort auf «Gelingt die Kommunikation?» ist: <em>zuerst nicht</em>.</td></tr>
+          <tr><td class="term">Erzählperspektive</td>
+            <td>Aus welcher Sicht wird erzählt? Er- oder Ich-Form?</td>
+            <td>Einmal festlegen und <b>durchhalten</b>. Perspektivbrüche kosten sicher Punkte.</td></tr>
+          <tr><td class="term">Anfang und Ende</td>
+            <td>Wie beginnt die Geschichte unmittelbar (Tätigkeit, Äusserung, Stimmung, Situation)?
+              Worauf wird der Leser neugierig? Wie löst sich der Konflikt auf, bleibt er bestehen
+              oder verschärft er sich? Worüber denkt der Leser mit dem Schluss nach?</td>
+            <td>Die letzte Frage ist die wichtigste der ganzen Prüfung.</td></tr>
+          <tr><td class="term">Titelalternativen</td>
+            <td>(a) Titel, der mit dem <b>Problem</b> zusammenhängt. (b) Titel, der mit den
+              <b>Figuren oder der Handlung</b> (Gegenstände, Situationen) zusammenhängt.
+              (c) Titel, der als <b>Satz oder Phrase im Text</b> vorkommen soll.</td>
+            <td>Drei Varianten notieren, nach der Erstfassung entscheiden.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Vollständig ausgefülltes Musterbeispiel</h3>
+    <p class="section-sub">Eine Figurenkonstellation, die sich an jeden vorgegebenen Ort und Anlass anpassen lässt.</p>
+
+    <h4>Ideenfindung</h4>
+    <p><b>Idee in einem Satz:</b> Lorena gerät mit ihrer Freundin in einen Konflikt, weil sie
+      Zustimmung zeigt, obwohl sie etwas anderes braucht, und muss entscheiden, ob sie das
+      endlich ausspricht.<br>
+      <b>Problemfrage:</b> Wie ehrlich kann Lorena zu ihrer Freundin sein, wenn sie Angst hat,
+      sie mit ihrer eigenen Entscheidung zu enttäuschen?</p>
+
+    <h4>Figuren</h4>
+    <div class="grid2">
+      <div class="card" style="box-shadow:none;margin:0;">
+        <h4 style="margin-top:0;">Figur 1 — Lorena</h4>
+        <ul class="clean">
+          <li><b>Alter:</b> 17, weiblich</li>
+          <li><b>Aussehen:</b> schulterlange braune Haare, Pullover und Jeans; bei Anspannung zieht sie den Ärmel über die Finger</li>
+          <li><b>Lebensumfeld:</b> Lernende an der Berufsmaturitätsschule, lebt bei der Familie, bringt Schule, Arbeit und Freundschaften unter einen Hut</li>
+          <li><b>(Un-)Zufriedenheit:</b> verlässlich und aufmerksam; ärgert sich, dass sie oft Ja sagt und sich danach übergangen fühlt; verbirgt Unsicherheit hinter «Schon gut»</li>
+          <li><b>Sprache:</b> einfaches Alltagsdeutsch, anfangs ausweichend und beschwichtigend, unter Druck knapp; später klarer</li>
+          <li><b>Repräsentiert:</b> Menschen, die dazugehören möchten und dabei ihre eigenen Bedürfnisse zurückstellen</li>
+        </ul>
+      </div>
+      <div class="card" style="box-shadow:none;margin:0;">
+        <h4 style="margin-top:0;">Figur 2 — Mia</h4>
+        <ul class="clean">
+          <li><b>Alter:</b> 18, weiblich</li>
+          <li><b>Aussehen:</b> dunkle Haare, meist zusammengebunden; abgenutzte Umhängetasche, deren Riemen sie bei Ungeduld zurechtrückt</li>
+          <li><b>Lebensumfeld:</b> ebenfalls in Ausbildung, mit Lorena seit der Schulzeit befreundet; plant gern gemeinsame Dinge und übernimmt die Initiative</li>
+          <li><b>(Un-)Zufriedenheit:</b> mag Lorenas Verlässlichkeit, fühlt sich durch ihr Ausweichen allein gelassen; wirkt selbstsicher, braucht mehr Rückhalt, als sie zugibt</li>
+          <li><b>Sprache:</b> direkt und schnell, teils ungeduldig; fragt erst nach, wenn Lorena anders reagiert als erwartet</li>
+          <li><b>Repräsentiert:</b> Menschen, die für andere mitentscheiden und Schweigen vorschnell als Zustimmung verstehen</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>Konflikt</h4>
+    <p><b>Lorena:</b> möchte die Freundschaft bewahren und zugleich ernst genommen werden; will
+      eine Erwartung nicht erfüllen. Hindernis: Angst vor Streit und davor, egoistisch zu wirken.<br>
+      <b>Mia:</b> möchte sich auf Lorena verlassen können und erwartet Unterstützung; versteht
+      deren Zögern zunächst als Desinteresse. Ihr Bedürfnis ist nachvollziehbar, doch sie fragt
+      zu wenig nach.</p>
+    <p><b>Verlauf:</b> Mia geht von Lorenas Einverständnis aus → Lorena weicht aus → Mia drängt,
+      weil sie eine Antwort braucht → Lorena reagiert ungewohnt scharf → eine verletzte Reaktion
+      oder eine Pause bringt beide zum Innehalten → Lorena äussert erstmals ihr wirkliches
+      Bedürfnis.</p>
+
+    <h4>Momenthaftes Geschehnis</h4>
+    <p>Ein einziges kurzes Gespräch von wenigen Minuten; zwei handelnde Figuren, ein Schauplatz,
+      geradliniger Verlauf. Eine kleine Entscheidung macht ein grösseres Muster der Freundschaft
+      sichtbar. Vorgeschichte höchstens in einer knappen Andeutung. Ort und konkreter Anlass
+      werden erst an der Prüfung aus der Aufgabenstellung übernommen.</p>
+
+    <h4>Sinnbild / Symbolik</h4>
+    <p>Lorenas Hand im Ärmel: Anfangs verbirgt sie ihre Finger und hält den Stoff fest; beim
+      ehrlicheren Sprechen lässt sie ihn los. Die Geste steht für Zurückhaltung und eine
+      vorsichtige Öffnung. Nur sparsam wiederholen, die Bedeutung nie erklären. Bietet der
+      vorgegebene Ort einen passenderen Gegenstand, diesen stattdessen verwenden.</p>
+
+    <h4>Dialog</h4>
+    <p><b>Worüber:</b> vordergründig über eine konkrete Bitte, einen gemeinsamen Plan oder eine
+      anstehende Entscheidung. Darunter: Darf Lorena widersprechen? Wird Mia dann noch zu ihr
+      halten?<br>
+      <b>Gelingt die Kommunikation?</b> Anfangs nicht: Lorena hofft, Mia bemerke ihr Unbehagen;
+      Mia hört nur das scheinbare Einverständnis. Am Wendepunkt spricht Lorena deutlicher, Mia
+      hält inne — ohne dass sofort alles geklärt ist.<br>
+      <b>Wie:</b> kurze, natürliche Sätze, Unterbrechungen und Pausen. Mögliche Tonlage:
+      «Du hast doch nichts gesagt.» – «Du hast auch nicht gefragt.»</p>
+
+    <h4>Erzählperspektive</h4>
+    <p>Personales Erzählen aus Lorenas Sicht, 3. Person, Präteritum. Nur ihre Wahrnehmungen und
+      Gedanken sind zugänglich; Mias Gefühle werden über Stimme, Gesten und Handlungen
+      erschlossen. Erzählerbericht und direkte Rede mit gelegentlicher erlebter Rede verbinden,
+      etwa: <em>Warum hatte sie schon wieder genickt?</em> Keine erklärenden Kommentare.</p>
+
+    <h4>Anfang und Ende</h4>
+    <p><b>Anfang:</b> mitten in eine Handlung oder einen angespannten Gesprächsmoment einsteigen —
+      Lorena hat gerade genickt, obwohl sie widersprechen wollte, oder Mia wartet auf ihre Antwort.
+      Keine Vorstellung der Figuren. Die Situation sofort durch eine konkrete Tätigkeit und ein
+      bis zwei Sinneseindrücke verankern.<br>
+      <b>Neugier:</b> Wozu soll Lorena sich entscheiden? Warum widerspricht sie nicht? Was steht
+      zwischen den beiden, obwohl ihre Worte alltäglich klingen?<br>
+      <b>Ende:</b> Lorena setzt eine kleine Grenze oder benennt ihre Unsicherheit, statt erneut
+      auszuweichen. Eine kurze Pause oder eine veränderte Geste zeigt den Wendepunkt. Ob Mia sie
+      versteht, bleibt offen. Kein abrupter Abbruch: Lorenas verändertes Verhalten muss bereits
+      sichtbar sein.<br>
+      <b>Nachdenken:</b> Wie oft wird Schweigen mit Einverständnis verwechselt? Was hält eine
+      Freundschaft aus? — ohne diese Fragen als Moral auszuformulieren.</p>
+
+    <h4>Titelalternativen</h4>
+    <ul class="clean">
+      <li><b>Zum Problem:</b> «Das leise Nein»</li>
+      <li><b>Zu Figuren/Handlung:</b> «Die Hand im Ärmel» — nur wählen, wenn die Geste im fertigen Text wichtig bleibt</li>
+      <li><b>Als Phrase im Text:</b> «Schon gut» — drückt anfangs Lorenas Ausweichen aus und wird im Verlauf fragwürdig</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Schreibablauf in der Prüfung</h3>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><b>Aufgabenstellung lesen</b> und markieren,
+        was vorgegeben ist (Ort, Anlass, Thema, Bild, Zeitungsmeldung, Perspektive, Mindestanzahl
+        Darstellungsformen).</div></div>
+      <div class="step"><div class="n">2</div><div><b>Schreibplan stichwortartig füllen</b> —
+        10 Minuten, nur Stichworte. Besonders: Konflikt, Wendepunkt, Symbol, Schlussgedanke.</div></div>
+      <div class="step"><div class="n">3</div><div><b>Ersten Satz formulieren</b>, bevor du
+        losschreibst. Er entscheidet über den unmittelbaren Einstieg.</div></div>
+      <div class="step"><div class="n">4</div><div><b>Erstversion schreiben</b> — mit einem sehr
+        <b>breiten Rand</b> für die Überarbeitung, gut lesbar.</div></div>
+      <div class="step"><div class="n">5</div><div><b>Überarbeiten</b> nach der Kriterienliste in
+        Abschnitt 10. Streichen ist hier wichtiger als Ergänzen.</div></div>
+      <div class="step"><div class="n">6</div><div><b>Titel festlegen</b> — erst jetzt, wenn der
+        Text steht.</div></div>
+    </div>
+    <div class="callout warn">
+      <strong>Zwei Anweisungen, die wörtlich im Material stehen:</strong>
+      «Beschreibungen unbedingt vermeiden! Personen, Umstände, Stimmungen, Örtlichkeiten — alles
+      ist in Handlung aufzulösen.» und «Sparen Sie sich überdeutliche Erklärungen. Kurzgeschichten
+      leben oft von Andeutungen, sind Situationsaufnahmen … Nichts zerreden, sondern verbergen.»
+    </div>
+  </div>
+</section>
+
+<section id="ueberarbeiten">
+  <h2>10 · Überarbeiten und Endredaktion</h2>
+  <p class="section-sub">Eine Kurzgeschichte verbessern heisst: in Handlung auflösen und Überflüssiges streichen.</p>
+
+  <div class="card">
+    <h3>Das Prinzip an einem Beispiel</h3>
+    <div class="tt">
+      <div class="t"><b>Vorher</b>Er sass traurig in seinem spiessig eingerichteten Wohnzimmer
+        und dachte nach. Im Fernseher lief GZSZ. Dort ging es um eine Liebeserklärung. Der junge
+        Mann sagte leise, dass er die Frau nie verlassen würde.</div>
+      <div class="s"><b>Nachher</b>Ein Gummibaum, ein Sofa … Bestellware braun. Was für ein Leben.
+        Er schaute zum Fernseher. Seifenoper. «Ich werde dich nie verlassen», hauchte der Mann.</div>
+    </div>
+    <p>Was passiert ist: «traurig» und «spiessig» sind gestrichen und durch Gegenstände ersetzt
+      («Gummibaum», «Bestellware braun»). Die Wertung «Was für ein Leben» ist in die erlebte Rede
+      der Figur gewandert statt beim Erzähler zu bleiben. Die indirekte Rede ist zur direkten Rede
+      geworden und damit konkret hörbar. Der Text ist kürzer und sagt mehr.</p>
+  </div>
+
+  <div class="card">
+    <h3>Die drei Überarbeitungsschritte</h3>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><b>Überarbeiten durch die Autorin.</b>
+        Überflüssiges, Erläuterndes und Kitschiges streichen. Die Geschichte zusammenkürzen.
+        Ideen in Randbemerkungen festhalten. Dann prüfen, ob etwas ausgebaut oder umgestellt
+        werden soll. Der Text lebt von Andeutungen und Momentaufnahmen und regt durch
+        Verschlüsseltes oder Ausgespartes zum Nachdenken an.</div></div>
+      <div class="step"><div class="n">2</div><div><b>Überarbeiten durch Lektoren.</b> In einer
+        Schreibkonferenz liest eine andere Gruppe den Text abschnittsweise: Fehler korrigieren,
+        zu Streichendes einklammern, Verbesserungsvorschläge an den Rand. Danach besprechen
+        Lektorin und Autorin die Korrekturen.</div></div>
+      <div class="step"><div class="n">3</div><div><b>Endversion erstellen.</b> Korrekturfassungen
+        dürfen chaotisch aussehen — Originalhandschriften von Dichtern sind immer voller
+        Streichungen, Notizen und Korrekturen.</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Die Prüfkriterien — zugleich die Bewertungskriterien</h3>
+    <p>Das ist die Liste, mit der dein Text beurteilt wird. Geh sie nach dem Schreiben Punkt für
+      Punkt durch:</p>
+    <ul class="checklist">
+      <li><input type="checkbox" aria-label="Kriterium 1"><span>Sind ausdrucksstarke Wörter bzw. Formulierungen gewählt?</span></li>
+      <li><input type="checkbox" aria-label="Kriterium 2"><span>Wird das zu Beschreibende als Handlung dargeboten?</span></li>
+      <li><input type="checkbox" aria-label="Kriterium 3"><span>Beginnt der Text mit einer Momentaufnahme und endet offen, aber pointiert?</span></li>
+      <li><input type="checkbox" aria-label="Kriterium 4"><span>Ist das Verhalten der Figuren in sich stimmig und treffsicher dargestellt?</span></li>
+      <li><input type="checkbox" aria-label="Kriterium 5"><span>Wird ein Konflikt deutlich?</span></li>
+      <li><input type="checkbox" aria-label="Kriterium 6"><span>Gipfelt dieser Konflikt in einem Problem, das auch die Lesenden betrifft?</span></li>
+      <li><input type="checkbox" aria-label="Kriterium 7"><span>Werden gezielt Leerstellen gelassen, die zum Nachdenken anregen?</span></li>
+      <li><input type="checkbox" aria-label="Kriterium 8"><span>Werden Aussagen verschlüsselt, haben diese Symbolcharakter?</span></li>
+      <li><input type="checkbox" aria-label="Kriterium 9"><span>Wird Atmosphäre über Situationen, Handlungen oder Örtlichkeiten vermittelt?</span></li>
+    </ul>
+    <div class="callout tip">
+      <strong>Lerne diese neun Fragen auswendig.</strong> Sie sind gleichzeitig deine
+      Überarbeitungs-Checkliste <em>und</em> die wahrscheinlichste Grundlage für eine
+      Analysefrage («Beurteilen Sie, inwieweit dieser Text typische Merkmale der Textsorte
+      umsetzt»).
+    </div>
+  </div>
+</section>
+
+<section id="fehler">
+  <h2>11 · Typische Fehler und Fallen</h2>
+  <p class="section-sub">Die Punkteverluste, die sich am leichtesten vermeiden lassen.</p>
+  <div class="card">
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Fehler</th><th>Warum er passiert</th><th>Gegenmittel</th></tr></thead>
+        <tbody>
+          <tr><td class="term">Einleitung vor dem Einstieg</td>
+            <td>Der Reflex aus dem Aufsatzunterricht: zuerst Figuren und Ort vorstellen.</td>
+            <td>Schreib den ersten Absatz — und streich ihn dann. In 90 Prozent der Fälle beginnt
+              die Geschichte beim zweiten.</td></tr>
+          <tr><td class="term">Adjektiv-Charakterisierung</td>
+            <td>«Sie war unsicher und schüchtern» ist schneller geschrieben als eine Geste.</td>
+            <td>Jedes Charakter-Adjektiv markieren und durch eine Handlung ersetzen.</td></tr>
+          <tr><td class="term">Erklärter Schluss</td>
+            <td>Angst, nicht verstanden zu werden.</td>
+            <td>Letzten Satz streichen und prüfen, ob die Geschichte dadurch besser wird. Meistens ja.</td></tr>
+          <tr><td class="term">Moral als Schlusssatz</td>
+            <td>Verwechslung mit der Fabel oder Parabel.</td>
+            <td>Die Frage stellen lassen, nicht beantworten.</td></tr>
+          <tr><td class="term">Erklärtes Symbol</td>
+            <td>Man will sichergehen, dass die Lehrperson das Symbol bemerkt.</td>
+            <td>Das Symbol lieber einmal mehr <em>zeigen</em> (wiederholen, variieren) als einmal erklären.</td></tr>
+          <tr><td class="term">Zu viele Figuren</td>
+            <td>Jede neue Figur wirkt wie eine neue Möglichkeit.</td>
+            <td>Maximal zwei handelnde Figuren. Dritte Personen bleiben erwähnte Namen.</td></tr>
+          <tr><td class="term">Perspektivbruch</td>
+            <td>Man will zeigen, was die andere Figur fühlt.</td>
+            <td>Bei personalem Erzählen: Gefühle der zweiten Figur <b>nur</b> über Stimme, Gesten,
+              Handlungen. Ein einziger Satz aus ihrem Kopf zerstört die Perspektive.</td></tr>
+          <tr><td class="term">Erlebte Rede ≠ innerer Monolog</td>
+            <td>Beide geben Gedanken wieder.</td>
+            <td>Zwei Merkmale prüfen: Person und Tempus. 3./Präteritum = erlebte Rede,
+              1./Präsens = innerer Monolog.</td></tr>
+          <tr><td class="term">Indirekte Rede im Indikativ</td>
+            <td>Mündlicher Sprachgebrauch.</td>
+            <td>Konjunktiv I, ersatzweise II — und bewusst entscheiden, ob Zweifel mitschwingen soll.</td></tr>
+          <tr><td class="term">Wendepunkt fehlt</td>
+            <td>Zeitmangel oder Stimmungsbild statt Geschichte.</td>
+            <td>Wendepunkt im Schreibplan festhalten, bevor du anfängst.</td></tr>
+          <tr><td class="term">Zu grosse Zeitspanne</td>
+            <td>Man will die Entwicklung der Figur zeigen.</td>
+            <td>Entwicklung geschieht in einem Moment sichtbar — nicht über Monate erzählt.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="uebungen">
+  <h2>Übungen</h2>
+  <p class="section-sub">18 Aufgaben, Level 1 (Grundlagen) bis Level 5 (Prüfungsniveau).
+    Erst selbst lösen, dann die Lösung aufklappen.</p>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü1 · Merkmale erkennen</h4><span class="tag lvl">Level 1</span><span class="tag lz">L1</span></div>
+    <p>Welche fünf der folgenden Aussagen treffen auf die Kurzgeschichte zu?</p>
+    <ol class="clean" type="a">
+      <li>Die Handlung umfasst oft mehrere Jahre.</li>
+      <li>Der Einstieg erfolgt unmittelbar, ohne Einleitung.</li>
+      <li>Es treten meist nur ein bis drei Figuren auf.</li>
+      <li>Am Schluss steht eine klar formulierte Lehre.</li>
+      <li>Der Schluss ist häufig offen.</li>
+      <li>Das retardierende Moment ist ein typisches Bauelement.</li>
+      <li>Die Sprache ist meist knapp und alltagsnah.</li>
+      <li>Vieles bleibt angedeutet und wird nicht erklärt.</li>
+    </ol>
+    <details><summary>Lösung anzeigen</summary>
+      <p><b>Richtig: b, c, e, g, h.</b></p>
+      <p><b>Geprüft wird</b> die Merkmalsliste. <b>Falsch sind:</b></p>
+      <ul class="clean">
+        <li><b>a</b> — die Kurzgeschichte erzählt ein momenthaftes Geschehnis, oft Minuten bis Stunden.</li>
+        <li><b>d</b> — eine ausformulierte Lehre gehört zur Fabel bzw. zur Parabel, nicht zur Kurzgeschichte. Sie soll Nachdenken auslösen, nicht belehren.</li>
+        <li><b>f</b> — das retardierende Moment (4. Akt des klassischen Dramas) fehlt gerade, weil dafür der Platz fehlt.</li>
+      </ul>
+      <p><b>Typischer Irrweg:</b> «offener Schluss» mit «abgebrochener Schluss» zu verwechseln.
+        Offen heisst nicht unfertig — der Wendepunkt muss vorhanden und sichtbar sein.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü2 · Tell → Show</h4><span class="tag lvl">Level 2</span><span class="tag lz">L2</span></div>
+    <p>Schreibe die folgenden drei Tell-Sätze in Show um. Verwende pro Satz mindestens zwei
+      verschiedene Sinne und vermeide Verben des Intellekts.</p>
+    <ol class="clean">
+      <li>Das Wartezimmer war unangenehm.</li>
+      <li>Er war wütend auf seinen Bruder.</li>
+      <li>Die Wohnung wirkte seit Jahren unbewohnt.</li>
+    </ol>
+    <details><summary>Lösung anzeigen</summary>
+      <p><b>Geprüft wird</b> Show, don't tell über Sinneseindrücke und Konkretion. Es gibt keine
+        einzig richtige Lösung — entscheidend ist, dass keine Wertung mehr dasteht. Musterlösungen:</p>
+      <ol class="clean">
+        <li>Das Kunstleder klebte an seinen Kniekehlen. Irgendwo tickte eine Uhr, die man nicht
+          sah, und auf dem Tisch lag eine Zeitschrift von vor drei Jahren, deren Ecken jemand
+          eingerollt hatte. Es roch nach Desinfektionsmittel und kaltem Kaffee.</li>
+        <li>Er stellte die Tasse so hart ab, dass Tee über den Rand schwappte, und schob den
+          Stuhl mit dem Fussgelenk zurück. «Ja», sagte er. Mehr nicht. Beim Hinausgehen liess
+          er die Tür ins Schloss fallen.</li>
+        <li>Auf dem Fensterbrett lag eine Staubschicht, in der seine Fingerkuppe eine klare
+          Spur hinterliess. Die Luft schmeckte abgestanden. Im Rohr unter dem Lavabo gluckste
+          es nicht einmal mehr.</li>
+      </ol>
+      <p><b>Woran du deine eigene Lösung prüfst:</b> Kommt eines der Wörter «unangenehm»,
+        «wütend», «unbewohnt» oder ein Synonym darin vor? Dann ist es noch Tell. Steht ein
+        Intellekt-Verb («er dachte», «man merkte») darin? Streichen.</p>
+      <p><b>Typischer Irrweg:</b> Adjektivhäufung («das muffige, kalte, hässliche Zimmer») statt
+        konkreter Wahrnehmungen.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü3 · Indirekte Charakterisierung</h4><span class="tag lvl">Level 2</span><span class="tag lz">L2</span></div>
+    <p>Gegeben: «Herr Brunner war pedantisch und freudlos.» Charakterisiere ihn stattdessen in
+      drei bis vier Sätzen ausschliesslich über Handlung, Gegenstände und direkte Rede. Das Wort
+      «pedantisch» und jedes Synonym sind verboten.</p>
+    <details><summary>Lösung anzeigen</summary>
+      <p><b>Musterlösung:</b> Herr Brunner richtete die drei Kugelschreiber auf seinem Pult
+        parallel aus, bevor er sich setzte. Die Kaffeetasse stellte er auf denselben Untersetzer
+        wie jeden Morgen, mit dem Henkel nach rechts. «Sie haben das Formular mit blauer Tinte
+        ausgefüllt», sagte er und schob es zurück über den Tisch. Dann sah er auf die Uhr,
+        obwohl es erst zwanzig nach acht war.</p>
+      <p><b>Geprüft wird</b> der Verzicht auf Etiketten. Beachte: Es fällt kein einziges
+        Charakter-Adjektiv, und trotzdem ist das Urteil beim Lesen unausweichlich. Zusätzlich
+        wird hier die direkte Rede zur Charakterisierung genutzt — der Satz «Sie haben das
+        Formular mit blauer Tinte ausgefüllt» charakterisiert Brunner stärker als jedes Adjektiv.</p>
+      <p><b>Typischer Irrweg:</b> die Handlung schildern <em>und</em> danach das Urteil nachliefern
+        («… man merkte sofort, wie pedantisch er war»). Genau dieser Nachsatz ist der Fehler.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü4 · Perspektive bestimmen</h4><span class="tag lvl">Level 2</span><span class="tag lz">L3</span></div>
+    <p>Bestimme die Erzählperspektive und begründe mit <em>einem</em> Textmerkmal:</p>
+    <ol class="clean">
+      <li>«Die Frau stellte den Koffer ab und sagte nichts. Der Mann an der Theke schob ihr ein Glas hin. Draussen fuhr ein Bus vorbei.»</li>
+      <li>«Lena wusste nicht, dass Tim bereits seit einer Woche eine Zusage in der Tasche hatte. Auch Tim ahnte nicht, wie sehr sie sich davor fürchtete, allein zurückzubleiben.»</li>
+      <li>«Sie hörte Schritte im Treppenhaus. Vier, fünf, sechs. Ob das schon er war? Sie wischte sich die Hände an der Hose ab.»</li>
+    </ol>
+    <details><summary>Lösung anzeigen</summary>
+      <ol class="clean">
+        <li><b>Neutrales Erzählen</b> (Erzähler &lt; Figuren). Es wird ausschliesslich berichtet,
+          was sicht- und hörbar ist; kein einziger Gedanke, keine Wertung. Kameraperspektive.</li>
+        <li><b>Auktoriales Erzählen</b> (Erzähler &gt; Figuren). Der Erzähler kennt die Innensicht
+          <em>beider</em> Figuren und weiss zudem mehr als sie («Lena wusste nicht, dass …»).
+          Das ist Wissensvorsprung — das sichere Erkennungsmerkmal.</li>
+        <li><b>Personales Erzählen</b> (Erzähler = Figur), 3. Person. Wir sind in genau einem
+          Kopf; «Ob das schon er war?» ist zudem <b>erlebte Rede</b>.</li>
+      </ol>
+      <p><b>Typischer Irrweg:</b> Beispiel 3 für auktorial zu halten, weil «sie» dasteht. Die
+        Er-/Sie-Form sagt nichts über die Perspektive — nur die Reichweite des Wissens tut das.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü5 · Darstellungsformen zuordnen</h4><span class="tag lvl">Level 2</span><span class="tag lz">L4 · L5</span></div>
+    <p>Ordne jeder Textstelle genau eine Darstellungsform zu.</p>
+    <ol class="clean">
+      <li>«Der Bahnhof war neu, aus Glas und hellem Beton, und am Abend spiegelten sich die Anzeigetafeln in den Fenstern.»</li>
+      <li>«Er sagte, er habe den Schlüssel gestern noch gehabt.»</li>
+      <li>Hatte sie das wirklich gerade gesagt? Nein, das konnte nicht sein.</li>
+      <li>«Gib ihn mir», sagte sie und streckte die Hand aus.</li>
+      <li>Ich kann das nicht. Ich stehe hier und kann es einfach nicht.</li>
+      <li>Er nahm den Mantel vom Haken und ging zur Tür.</li>
+      <li>Dass daraus nichts Gutes entstehen konnte, hätte jeder sehen müssen.</li>
+    </ol>
+    <details><summary>Lösung anzeigen</summary>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Nr.</th><th>Form</th><th>Erkennungsmerkmal</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="term">Beschreibung</td><td>Der Erzähler unterbricht, um den Schauplatz zu schildern.</td></tr>
+            <tr><td>2</td><td class="term">Indirekte Rede</td><td>Keine Anführungszeichen, Konjunktiv I («habe»).</td></tr>
+            <tr><td>3</td><td class="term">Erlebte Rede</td><td>3. Person, Präteritum, Frage ohne Anführungszeichen und ohne Redebegleitsatz.</td></tr>
+            <tr><td>4</td><td class="term">Direkte Rede</td><td>Wörtliche Wiedergabe mit Anführungszeichen und Redebegleitsatz.</td></tr>
+            <tr><td>5</td><td class="term">Innerer Monolog</td><td>1. Person, Präsens, kein Erzähler dazwischen.</td></tr>
+            <tr><td>6</td><td class="term">Erzählerbericht</td><td>Schilderung des Handlungsfortgangs.</td></tr>
+            <tr><td>7</td><td class="term">Erzählerkommentar</td><td>Wertende Einschätzung des Erzählers über das Geschehen.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><b>Die kniffligen Paare:</b> 3 gegen 5 (Person + Tempus prüfen) und 3 gegen 7. Bei 7
+        liegt eine allgemeine Einschätzung vor («hätte jeder sehen müssen»), die über den
+        Horizont einer einzelnen Figur hinausgeht — deshalb Kommentar, nicht erlebte Rede.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü6 · Umformen zwischen Darstellungsformen</h4><span class="tag lvl">Level 3</span><span class="tag lz">L5</span></div>
+    <p>Gegeben: <em>«Ich halte das keine Minute länger aus», dachte Jana.</em><br>
+      Forme den Gedanken um in (a) erlebte Rede und (b) inneren Monolog. Erkläre anschliessend
+      in einem Satz, welche Wirkung sich jeweils ändert.</p>
+    <details><summary>Lösung anzeigen</summary>
+      <p><b>(a) Erlebte Rede:</b> Sie hielt das keine Minute länger aus. Keine einzige Minute.</p>
+      <p><b>(b) Innerer Monolog:</b> Ich halte das keine Minute länger aus. Keine einzige Minute.</p>
+      <p><b>Formale Prüfung:</b> (a) 3. Person + Präteritum, kein «dachte», keine
+        Anführungszeichen. (b) 1. Person + Präsens, ebenfalls ohne Begleitsatz — genau der
+        Begleitsatz «dachte Jana» macht aus der Ausgangsform einen <em>Gedankenbericht</em> in
+        direkter Rede.</p>
+      <p><b>Wirkung:</b> Die erlebte Rede hält eine dünne Erzählerschicht aufrecht — wir sind
+        nah an Jana, sehen sie aber noch von aussen. Der innere Monolog entfernt den Erzähler
+        vollständig: Wir sind in ihrem Kopf und in ihrer Gegenwart, was die Szene dringlicher
+        und unmittelbarer macht.</p>
+      <p><b>Typischer Irrweg:</b> den Redebegleitsatz stehen zu lassen. «Sie hielt das keine
+        Minute länger aus, dachte sie» ist weder erlebte Rede noch innerer Monolog.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü7 · Modus und Haltung</h4><span class="tag lvl">Level 3</span><span class="tag lz">L6</span></div>
+    <p>Setze die direkte Rede «Ich habe das Geld gestern eingezahlt» in die indirekte Rede, und
+      zwar dreimal: (a) neutral, (b) so, dass Zustimmung mitschwingt, (c) so, dass Zweifel
+      mitschwingt. Begründe jede Form.</p>
+    <details><summary>Lösung anzeigen</summary>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Variante</th><th>Satz</th><th>Modus</th><th>Begründung</th></tr></thead>
+          <tbody>
+            <tr><td>(a) neutral</td><td>Er sagt, er <b>habe</b> das Geld gestern eingezahlt.</td>
+              <td>Konjunktiv I</td>
+              <td>Standardform der indirekten Rede. Reine Wiedergabe, ohne Stellungnahme — die Form, die in Nachrichten verwendet wird.</td></tr>
+            <tr><td>(b) Zustimmung</td><td>Er sagt, er <b>hat</b> das Geld gestern eingezahlt.</td>
+              <td>Indikativ</td>
+              <td>Der Indikativ lässt darauf schliessen, dass wir dem Sprecher glauben bzw. zustimmen.</td></tr>
+            <tr><td>(c) Zweifel</td><td>Er sagt, er <b>hätte</b> das Geld gestern eingezahlt.</td>
+              <td>Konjunktiv II</td>
+              <td>Konjunktiv II, obwohl Konjunktiv I möglich wäre — daraus lässt sich schliessen, dass wir an der Wahrheit zweifeln.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><b>Wichtig für die Begründung:</b> Variante (c) funktioniert nur, <em>weil</em> «habe»
+        als Konjunktiv I hier eindeutig verfügbar ist. Bei einem Verb, dessen Konjunktiv I mit
+        dem Indikativ zusammenfällt (z. B. «sie zahlen ein» → «sie zahlen ein»), wäre «zahlten»
+        die normale Ersatzform und würde keinen Zweifel signalisieren.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü8 · Konflikt konstruieren</h4><span class="tag lvl">Level 3</span><span class="tag lz">L7</span></div>
+    <p>Gegeben ist nur eine Figur: <em>Nico, 19, Lernender, hat seinem Lehrmeister nicht gesagt,
+      dass er die Lehre abbrechen will.</em><br>
+      Konstruiere daraus (a) einen Konflikt mit Wunsch und Hindernis, (b) bestimme die
+      Konfliktart(en), (c) beschreibe den Verlauf in vier Schritten, (d) formuliere einen
+      Wendepunkt, der keine Lösung ist.</p>
+    <details><summary>Lösung anzeigen</summary>
+      <p><b>(a) Wunsch + Hindernis:</b> Nico will aussteigen und ehrlich sein. Hindernis: Der
+        Lehrmeister hat sich für ihn eingesetzt, als niemand sonst ihn wollte — Ehrlichkeit
+        fühlt sich wie Undankbarkeit an.</p>
+      <p><b>(b) Konfliktart:</b> primär <b>persönlicher Konflikt</b> (Nico vs. sich selbst:
+        Loyalität gegen eigenes Leben), überlagert von einem <b>Beziehungskonflikt</b>
+        (Nico vs. Lehrmeister) und einem <b>Bewertungskonflikt</b> (Abbruch gilt im Umfeld als
+        Versagen).</p>
+      <p><b>(c) Verlauf:</b> 1. Der Lehrmeister erzählt beiläufig, er habe Nico bereits für den
+        Folgekurs angemeldet. → 2. Nico weicht aus, nickt, redet über das Wetter. → 3. Der
+        Lehrmeister bemerkt, dass etwas nicht stimmt, und fragt nach — freundlich, was es
+        schlimmer macht. → 4. Nico sagt einen Satz, den er nicht geplant hat.</p>
+      <p><b>(d) Wendepunkt ohne Lösung:</b> «Melden Sie mich nicht an.» — Danach schweigen beide.
+        Der Lehrmeister schraubt weiter an der Maschine, ohne aufzublicken. Nico bleibt stehen.
+        Ob er gehen darf, ob er gehen will, ob etwas zerbrochen ist: offen.</p>
+      <p><b>Warum das trägt:</b> Beide Figuren haben nachvollziehbare Ziele, niemand ist böse,
+        der Konflikt ist nicht in einem Satz lösbar, aber auch nicht zu gross. Und der
+        Wendepunkt ist eine <em>Handlung</em> (ein ausgesprochener Satz), kein Gedanke.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü9 · Symbole entwickeln</h4><span class="tag lvl">Level 3</span><span class="tag lz">L8</span></div>
+    <p>Finde zu jeder Aussage ein Symbol und beschreibe in einem Satz, wie du es <em>in Handlung</em>
+      zeigst — ohne es zu erklären.</p>
+    <ol class="clean">
+      <li>Eine Figur hält an etwas fest, das längst vorbei ist.</li>
+      <li>Zwei Menschen entfernen sich voneinander, ohne es auszusprechen.</li>
+      <li>Eine Figur beginnt, sich etwas zuzutrauen.</li>
+    </ol>
+    <details><summary>Lösung anzeigen</summary>
+      <ol class="clean">
+        <li><b>Symbol:</b> ein nicht ausgeschalteter Wecker für eine Schicht, die es nicht mehr
+          gibt. <b>In Handlung:</b> Sie stellt den Wecker abends weiter auf 4:40 und schaltet
+          ihn morgens aus, ohne aufzustehen.</li>
+        <li><b>Symbol:</b> zwei Tassen, von denen nur noch eine benutzt wird. <b>In Handlung:</b>
+          Er stellt beide Tassen hin, trinkt aus der einen und spült am Abend beide ab — die
+          zweite, ohne dass sie je gefüllt wurde.</li>
+        <li><b>Symbol:</b> die Hand im Ärmel. <b>In Handlung:</b> Dreimal im Text zieht sie den
+          Ärmel über die Finger; beim letzten Mal schiebt sie ihn zurück, bevor sie spricht.</li>
+      </ol>
+      <p><b>Bewertungskriterien für deine eigene Lösung:</b> (1) Das Symbol ist ein konkreter
+        Gegenstand oder eine Geste, kein abstraktes Bild. (2) Es taucht mehr als einmal auf.
+        (3) Es verändert sich am Wendepunkt. (4) Nirgends im Text steht, wofür es steht.</p>
+      <p><b>Typischer Irrweg:</b> abgegriffene Symbole ohne Verankerung in der Handlung
+        (die welke Rose, der dunkle Himmel). Ein Symbol wirkt, wenn es aus <em>dieser</em>
+        Situation stammt.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü10 · Spannungsbogen prüfen</h4><span class="tag lvl">Level 3</span><span class="tag lz">L9</span></div>
+    <p>Eine Mitschülerin hat folgenden Aufbau geplant. Finde die drei Strukturfehler und schlage
+      Korrekturen vor.</p>
+    <div class="callout">
+      1. Vorstellung von Mara (Alter, Familie, Hobbys) · 2. Rückblende auf den Umzug vor drei
+      Jahren · 3. Mara trifft eine alte Freundin · 4. Sie reden über früher · 5. Mara geht nach
+      Hause und denkt nach · 6. Sie beschliesst, sich öfter zu melden, und merkt, dass
+      Freundschaft Arbeit ist.
+    </div>
+    <details><summary>Lösung anzeigen</summary>
+      <p><b>Fehler 1 — Schritt 1: Vorstellung der Figur.</b> Verstösst gegen den unmittelbaren
+        Einstieg. <em>Korrektur:</em> streichen und bei Schritt 3 beginnen, mitten im ersten
+        Satz des Treffens.</p>
+      <p><b>Fehler 2 — Schritt 2: ausgebaute Rückblende.</b> Frisst Platz und zerstört die
+        Momenthaftigkeit. <em>Korrektur:</em> auf eine knappe Andeutung reduzieren, etwa einen
+        halben Satz im Dialog, und den Rest unter die Wasseroberfläche schieben.</p>
+      <p><b>Fehler 3 — Schritt 6: Lösung plus ausformulierte Moral.</b> «Sie merkt, dass
+        Freundschaft Arbeit ist» ist genau der Satz, der nicht dastehen darf. <em>Korrektur:</em>
+        mit einer Handlung enden, die offen bleibt — Mara tippt eine Nachricht und löscht sie
+        wieder; oder sie tippt sie und wir erfahren nicht, ob sie sendet.</p>
+      <p><b>Zusatzbefund:</b> Es fehlt ein echter <b>Wendepunkt</b>. «Sie reden über früher» ist
+        kein Höhepunkt. Es braucht einen Moment, in dem etwas kippt: ein Satz der Freundin, der
+        verletzt, oder eine Lücke im Gespräch, die beide bemerken.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü11 · Perspektive wechseln</h4><span class="tag lvl">Level 4</span><span class="tag lz">L3</span></div>
+    <p>Schreibe die folgende auktoriale Passage in personales Erzählen aus Sicht der Verkäuferin
+      um. Alles, was sie nicht wissen kann, muss verschwinden oder über Wahrnehmbares
+      rekonstruiert werden.</p>
+    <div class="callout">
+      Die Verkäuferin lächelte höflich, obwohl ihr die Füsse wehtaten. Der Mann vor ihr überlegte
+      bereits seit zehn Minuten, ob er sich die Uhr leisten konnte; er hatte sie seiner Tochter
+      zum Abschluss versprochen und wusste, dass die Miete am Montag abgebucht würde.
+    </div>
+    <details><summary>Lösung anzeigen</summary>
+      <p><b>Musterlösung:</b> Die Verkäuferin lächelte, obwohl ihr die Füsse wehtaten. Der Mann
+        stand nun seit zehn Minuten vor der Vitrine. Er hatte die Uhr zweimal in die Hand
+        genommen und zweimal zurückgelegt, und jedes Mal war sein Blick danach kurz zur
+        Preisauszeichnung gewandert. «Ist das die letzte in der Grösse?», fragte er. Sie nickte.
+        Er sah noch einmal auf sein Telefon, als stünde dort etwas, das sich seit dem letzten
+        Blick geändert haben könnte.</p>
+      <p><b>Was verschwinden musste:</b> das Versprechen an die Tochter, die Miete am Montag,
+        die Überlegung «ob er sie sich leisten konnte» — alles Innensicht des Mannes, zu der
+        die Verkäuferin keinen Zugang hat.</p>
+      <p><b>Was an ihre Stelle tritt:</b> beobachtbares Verhalten (zweimal hinlegen, Blick zum
+        Preis, Blick aufs Telefon). Interessanterweise versteht die Leserin die Situation
+        trotzdem — oder gerade deshalb besser. Das ist der Grund, warum personales Erzählen
+        für Kurzgeschichten so gut funktioniert.</p>
+      <p><b>Typischer Irrweg:</b> die Gedanken des Mannes in erlebte Rede umzuschreiben. Erlebte
+        Rede gibt die Gedanken <em>der Perspektivfigur</em> wieder — hier also der Verkäuferin,
+        nicht des Kunden.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü12 · Vier Darstellungsformen produzieren</h4><span class="tag lvl">Level 4</span><span class="tag lz">L4 · L5</span></div>
+    <p>Verfasse einen Text von 100–150 Wörtern, der zwischen Erzählerrede und Figurenrede wechselt
+      und dabei mindestens vier Darstellungsformen anwendet. Markiere sie anschliessend in einer
+      Tabelle.<br>
+      <b>Thema:</b> <em>Seit Wochen stand das Velo mit dem platten Reifen im Hof. Heute aber …</em></p>
+    <details><summary>Lösung anzeigen</summary>
+      <p><b>Musterlösung:</b></p>
+      <div class="callout">
+        Heute aber war der Hof leer. An der Stelle, wo der Lenker den Verputz der Mauer
+        abgeschabt hatte, lag nur noch ein heller Streifen Rost auf dem Pflaster. Der Nachbar
+        im Erdgeschoss kehrte Laub zusammen, sehr langsam, wie jemand, der etwas abwartet.<br><br>
+        Hatte es jemand mitgenommen? Es war doch nicht einmal fahrtüchtig gewesen.<br><br>
+        «Der Hauswart hat es gestern entsorgt», sagte der Nachbar, ohne aufzusehen. Er erklärte,
+        es habe schon dreimal ein Zettel daran gehangen, und er habe ihr das doch im Sommer
+        gesagt.<br><br>
+        Sie stellte den Einkauf ab. Drei Monate lang hatte sie den Flicken in der Schublade
+        liegen gehabt.
+      </div>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Darstellungsform</th><th>Beleg</th></tr></thead>
+          <tbody>
+            <tr><td class="term">Erzählerbericht</td><td>Sie stellte den Einkauf ab.</td></tr>
+            <tr><td class="term">Beschreibung</td><td>… lag nur noch ein heller Streifen Rost auf dem Pflaster.</td></tr>
+            <tr><td class="term">Erlebte Rede</td><td>Hatte es jemand mitgenommen? Es war doch nicht einmal fahrtüchtig gewesen.</td></tr>
+            <tr><td class="term">Direkte Rede</td><td>«Der Hauswart hat es gestern entsorgt», sagte der Nachbar.</td></tr>
+            <tr><td class="term">Indirekte Rede</td><td>Er erklärte, es habe schon dreimal ein Zettel daran gehangen, und er habe ihr das doch im Sommer gesagt.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><b>Bewertungskriterien:</b> (1) Mindestens vier Formen eindeutig belegbar. (2) Der
+        Wechsel wirkt natürlich, nicht abgehakt. (3) Die indirekte Rede steht im Konjunktiv I.
+        (4) Der letzte Satz (der Flicken in der Schublade) erklärt nichts und trägt trotzdem
+        die ganze Bedeutung — Eisbergprinzip.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü13 · Fremden Text beurteilen</h4><span class="tag lvl">Level 4</span><span class="tag lz">L1 · L8</span></div>
+    <p>Lies den Schülertext «Traumwandler» (Kurzfassung) und beurteile: Setzt er typische Merkmale
+      der Textsorte um? Überzeugt die Pointe?</p>
+    <div class="callout">
+      Jeder Mensch hat Träume. Egal, ob er wach ist oder ob er schläft. Es gibt schöne Träume,
+      Wunschträume, wirre Träume, Angstträume, vergessene Träume … Es gibt Träume — tief in uns,
+      wie in einem dicken Buch. Oft verlieren wir den Schlüssel, oft haben wir ihn nie gehabt —
+      aber er hatte ihn. Er war oft allein, schüchtern und in sich gekehrt, aber es störte ihn
+      nicht. Er konnte träumen. […] In seinen Träumen traute er sich, sie um eine Verabredung
+      zu bitten. […] Aber wie wäre es, wenn alles wirklich wäre? Da kam sie. Jetzt! Jetzt wollte
+      er sie fragen, ob sie mit ins Kino kommt. – Was ist das? – Sie geht an ihm vorbei. Sie
+      nimmt ihn gar nicht wahr. Sie geht auf Karlo zu, lächelt diesen unentwegt an. Und er …
+      träumt weiter.
+    </div>
+    <details><summary>Lösung anzeigen</summary>
+      <p><b>Erfüllte Merkmale:</b></p>
+      <ul class="clean">
+        <li><b>Wenige Figuren</b> — eine Hauptfigur, zwei nur erwähnte Nebenfiguren.</li>
+        <li><b>Kurzer Zeitraum / Momentaufnahme</b> — der eigentliche Vorgang dauert Sekunden.</li>
+        <li><b>Alltagskonflikt</b> — ein Aussenseiter, der nicht wagt, was er sich wünscht;
+          persönlicher Konflikt (Figur vs. sich selbst).</li>
+        <li><b>Offener, pointierter Schluss</b> — «Und er … träumt weiter» lässt offen, ob das
+          Resignation, Selbstschutz oder Trost ist.</li>
+        <li><b>Symbolik</b> — der Traum bzw. der «Schlüssel» zum «dicken Buch» als Bild für den
+          Zugang zum eigenen Inneren.</li>
+        <li><b>Zeitwechsel ins Präsens</b> am Höhepunkt («Da kam sie. Jetzt!») — ein wirksames
+          Mittel, um den Wendepunkt zu markieren.</li>
+      </ul>
+      <p><b>Nicht erfüllte Merkmale:</b></p>
+      <ul class="clean">
+        <li><b>Kein unmittelbarer Einstieg.</b> Der Text beginnt mit einer allgemeinen Betrachtung
+          über Träume — eine klassische Einleitung. Die Geschichte beginnt faktisch erst bei
+          «Da kam sie.»</li>
+        <li><b>Zu viel Erklärung statt Handlung.</b> «Er war oft allein, schüchtern und in sich
+          gekehrt» ist reine Tell-Charakterisierung mit Adjektiven — genau das, was indirekt
+          gezeigt werden sollte.</li>
+        <li><b>Keine ausgestaltete Szene.</b> Es fehlen Sinneseindrücke, direkte Rede und ein
+          konkreter Schauplatz.</li>
+      </ul>
+      <p><b>Zur Pointe:</b> Sie überzeugt grundsätzlich, weil der Schlusssatz die Eingangsidee
+        aufnimmt und kippen lässt: Was am Anfang als Stärke erschien («er hatte den Schlüssel»),
+        erweist sich am Ende als Fluchtbewegung. Geschwächt wird sie dadurch, dass der Text diese
+        Lesart durch die erklärende Einleitung bereits vorbereitet hat — die Leerstelle ist
+        kleiner, als sie sein könnte.</p>
+      <p><b>Konkreter Verbesserungsvorschlag:</b> Die ersten fünf Zeilen streichen, mit «Da kam
+        sie» beginnen und die Traumwelt in zwei kurzen Rückblendesätzen andeuten statt sie zu
+        erklären.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü14 · Fehlerhafte Lösung korrigieren</h4><span class="tag lvl">Level 4</span><span class="tag lz">L2</span></div>
+    <p>Jemand hat den Tell-Satz «Sie war spät dran und musste deswegen auf den Zug eilen» so
+      umgeschrieben. Finde die vier Verstösse gegen «show, don't tell» und korrigiere sie.</p>
+    <div class="callout">
+      Sie wusste, dass sie viel zu spät war, und sie fühlte sich sehr gestresst. Hektisch rannte
+      sie zum Bahnhof, weil sie den wichtigen Zug unbedingt erreichen wollte. Sie dachte daran,
+      wie schlimm es wäre, wenn sie ihn verpassen würde. Endlich erreichte sie den Bahnsteig.
+    </div>
+    <details><summary>Lösung anzeigen</summary>
+      <p><b>Die vier Verstösse:</b></p>
+      <ol class="clean">
+        <li><b>Verben des Intellekts:</b> «wusste», «dachte daran», «wollte». Alle streichen.</li>
+        <li><b>Benannte Gefühle statt gezeigter:</b> «fühlte sich sehr gestresst», «hektisch»,
+          «wie schlimm es wäre». Das sind Etiketten, keine Wahrnehmungen.</li>
+        <li><b>Keine Sinneseindrücke ausser dem Sehen</b> — kein Geräusch, keine Körperempfindung,
+          kein Geruch.</li>
+        <li><b>Vage Begriffe:</b> «der wichtige Zug», «der Bahnsteig», «endlich». Nichts ist
+          konkret; welcher Zug, welche Uhrzeit, welches Gleis?</li>
+      </ol>
+      <p><b>Korrigierte Fassung:</b> Mit rasendem Herzen und ausser Atem nahm sie die Treppe zu
+        Gleis 7 in Zweierschritten. Ihre Schritte hallten durch die Unterführung, Papier und
+        kalte Luft wirbelten ihr entgegen, und über ihr begann das Piepsen der Türen. Im letzten
+        Moment sprang sie hinein, kurz bevor es hinter ihr klickte.</p>
+      <p><b>Was die korrigierte Fassung besser macht:</b> Herzschlag und Atemlosigkeit (Körper),
+        Hall und Piepsen (Gehör), kalte Luft (Haut) ersetzen das Wort «gestresst». «Gleis 7» und
+        «Zweierschritte» ersetzen das Wort «hektisch». Und kein einziges Intellekt-Verb kommt
+        mehr vor.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü15 · Modus als Erzählmittel</h4><span class="tag lvl">Level 4</span><span class="tag lz">L5 · L6</span></div>
+    <p>Verfasse einen kurzen Text (60–90 Wörter), in dem eine Figur ausführlich über das Gesagte
+      einer anderen Figur berichtet. Lass <b>einzig durch den Modus des Verbs</b> durchscheinen,
+      wie der Erzähler zum Gesagten steht. Keine Wertung in Worten.</p>
+    <details><summary>Lösung anzeigen</summary>
+      <p><b>Musterlösung (mit wachsendem Zweifel):</b></p>
+      <div class="callout">
+        Dario erzählte am Tisch, er sei am Samstag beim Konzert gewesen. Er habe ganz vorne
+        gestanden, direkt an der Absperrung. Der Sänger habe ihm die Hand gegeben. Später sei
+        er noch im Backstage gewesen, dort hätten alle seinen Namen gewusst, und der
+        Schlagzeuger wäre sogar mit ihm essen gegangen. Das Foto hätte er leider verloren.
+      </div>
+      <p><b>Analyse:</b> Die ersten drei Sätze stehen im <b>Konjunktiv I</b> («sei», «habe») —
+        neutral wiedergegeben. Ab «hätten alle seinen Namen gewusst» und besonders bei «wäre
+        sogar mit ihm essen gegangen» und «hätte er leider verloren» wechselt der Text in den
+        <b>Konjunktiv II</b>, obwohl Konjunktiv I verfügbar wäre («seien», «sei», «habe»). Genau
+        dieser Wechsel signalisiert, dass der Erzähler ab hier nicht mehr glaubt, was Dario
+        sagt — ohne dass ein einziges wertendes Wort fällt.</p>
+      <p><b>Bewertungskriterien für deine Lösung:</b> (1) Durchgehend indirekte Rede. (2) Der
+        Modus wechselt an einer sinnvollen Stelle. (3) Konjunktiv II steht dort, wo Konjunktiv I
+        formal möglich gewesen wäre — sonst entsteht keine Zweifelwirkung. (4) Kein Kommentar
+        des Erzählers.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü16 · Konfliktgrösse beurteilen</h4><span class="tag lvl">Level 4</span><span class="tag lz">L7</span></div>
+    <p>Beurteile, ob die folgenden Konflikte für eine Kurzgeschichte taugen. Begründe und schlage
+      bei Bedarf eine Anpassung vor.</p>
+    <ol class="clean">
+      <li>Jemand sucht sein Portemonnaie und findet es in der Jackentasche.</li>
+      <li>Eine Frau arbeitet ihr Verhältnis zu ihrer verstorbenen Mutter auf, über zwanzig Jahre hinweg.</li>
+      <li>Ein Vater bemerkt beim Abendessen, dass seine Tochter ihn zum ersten Mal anlügt — und sagt nichts.</li>
+    </ol>
+    <details><summary>Lösung anzeigen</summary>
+      <p><b>1 — zu klein.</b> Es gibt keine gegensätzliche Kraft und keinen Wertekonflikt; das
+        Problem löst sich von selbst. <em>Anpassung:</em> Der Fund wird zum Problem — das
+        Portemonnaie liegt in der Jacke eines anderen, oder darin steckt etwas, das dort nicht
+        sein dürfte. Erst dann entsteht eine Entscheidung.</p>
+      <p><b>2 — zu gross.</b> Zwanzig Jahre sprengen den kurzen Zeitraum und die Momenthaftigkeit;
+        das Thema trägt einen Roman. <em>Anpassung:</em> einen einzigen Moment herausgreifen, in
+        dem das ganze Verhältnis sichtbar wird — etwa das Auflösen der Wohnung und die Frage, ob
+        ein bestimmter Gegenstand mitgenommen wird. Die zwanzig Jahre bleiben unter der
+        Wasseroberfläche.</p>
+      <p><b>3 — ideal.</b> Alltagssituation, zwei Figuren, wenige Minuten, ein innerer Konflikt
+        (ansprechen oder schweigen) mit einem Wertekonflikt (Vertrauen gegen Kontrolle), ein
+        klarer Wendepunkt (der Moment des Nichtssagens) und ein offener Schluss. Hier muss nichts
+        angepasst werden.</p>
+      <p><b>Die Prüffrage dahinter:</b> «Lässt sich der Konflikt in einem Satz lösen?» → zu klein.
+        «Braucht er mehr als einen Schauplatz und mehr als einen Tag?» → zu gross.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü17 · Schreibplan unter Zeitdruck</h4><span class="tag lvl">Level 5</span><span class="tag lz">L1 · L9 · L10</span></div>
+    <p>Aufgabenstellung wie in der Prüfung: <em>Verfasse zu der folgenden Zeitungsmeldung eine
+      Kurzgeschichte. Beachte dabei die Merkmale der Textsorte.</em></p>
+    <div class="callout">
+      <b>Fallschirm hing am Kran fest.</b> München. Mit einer dramatischen Bergungsaktion zwischen
+      Himmel und Erde haben Feuerwehrmänner in München einen Fallschirmspringer gerettet. Der
+      Basejumper war in der Nacht zum Samstag nach einem verbotenen Sprung aus dem 35. Stockwerk
+      eines noch nicht fertiggestellten Hochhauses von einer Windböe erfasst worden. Dabei
+      verfingen sich seine Gurte am Querausleger eines Krans. Der 32-jährige Student blieb in
+      Höhe des zehnten Stockwerks hilflos hängen und setzte per Handy einen Notruf ab.
+    </div>
+    <p>Erstelle in <b>zehn Minuten</b> einen vollständigen Schreibplan (alle Rubriken aus
+      Abschnitt 9, stichwortartig). Schreibe die Geschichte noch nicht.</p>
+    <details><summary>Musterlösung anzeigen</summary>
+      <p><b>Idee in einem Satz:</b> Während ein Basejumper am Kran hängt und auf die Feuerwehr
+        wartet, telefoniert er mit der einzigen Person, die er nicht anrufen wollte.</p>
+      <p><b>Problemfrage:</b> Wem sagt man die Wahrheit, wenn man nicht mehr sicher ist, ob man
+        noch Zeit dafür hat?</p>
+      <p><b>Figur 1 — Jonas, 32, Student.</b> Dünne Funktionsjacke, Hände kalt. Lebt allein,
+        finanziert sich mit Nachtschichten. (Un-)Zufriedenheit: braucht den Kick, um sich lebendig
+        zu fühlen; verachtet sich dafür ein wenig. Sprache: knapp, ironisch, weicht aus.
+        Repräsentiert Menschen, die Nähe durch Risiko ersetzen.</p>
+      <p><b>Figur 2 — Nur als Stimme am Telefon: der Vater (oder die Schwester).</b> Ruhig, sachlich,
+        fragt nicht nach dem Warum. Repräsentiert Menschen, die da sind, ohne dass man sie darum
+        bittet.</p>
+      <p><b>Konflikt:</b> Jonas will nicht als jemand dastehen, der Hilfe braucht (Ziel: Kontrolle
+        behalten). Hindernis: Er hängt buchstäblich fest. Persönlicher Konflikt, überlagert von
+        einem Beziehungskonflikt. Verlauf: Notruf abgesetzt → er ruft an, um «nur kurz Bescheid
+        zu sagen» → er spielt die Lage herunter → der andere merkt es an der Stimme → Jonas sagt
+        einen Satz, den er noch nie gesagt hat.</p>
+      <p><b>Momenthaftes Geschehnis:</b> die Wartezeit zwischen Notruf und Eintreffen der
+        Feuerwehr — etwa zwölf Minuten, ein Ort (in der Luft am Kran), ein Telefonat.</p>
+      <p><b>Symbol:</b> das Handy-Display, das langsam dunkler wird, bzw. der Akkustand.
+        Nicht erklären. Am Schluss leuchtet es ein letztes Mal auf.</p>
+      <p><b>Dialog:</b> vordergründig über Logistik («Wo bist du?» – «Draussen.»). Darunter: Darf
+        Jonas Angst haben? Kommunikation gelingt zuerst nicht — er lügt, der andere lässt es gelten.
+        Am Wendepunkt bricht es. Wie: kurze Sätze, Windgeräusch, Pausen, Unterbrechungen.</p>
+      <p><b>Erzählperspektive:</b> personal, Jonas, 3. Person, Präteritum. Die Gegenseite nur
+        über die Stimme im Hörer.</p>
+      <p><b>Anfang:</b> «Der Gurt schnitt ihm unter der Achsel ins Fleisch, und unter ihm drehte
+        sich die Baustelle langsam nach links.» — mitten hinein, keine Erklärung, wie er dort
+        hinkam.<br>
+        <b>Neugier:</b> Wo ist er? Warum ruft er diese Nummer? Was hat er verschwiegen?<br>
+        <b>Ende:</b> Das Blaulicht erscheint unten, er sagt den Satz, das Display geht aus.
+        Ob der andere ihn noch gehört hat: offen.<br>
+        <b>Nachdenken:</b> Wie viel muss passieren, damit jemand ehrlich wird?</p>
+      <p><b>Titel:</b> (a) zum Problem: «Freier Fall» · (b) zu Handlung/Gegenstand: «Zehnter Stock»
+        · (c) als Phrase im Text: «Mir geht's gut».</p>
+      <p><b>Worauf der Korrektor achten wird:</b> dass du die Zeitungsmeldung <em>nicht
+        nacherzählst</em>. Die Rettung selbst ist Hintergrund; die Geschichte ist das Telefonat.
+        Das ist der Unterschied zwischen einem Bericht und einer Kurzgeschichte.</p>
+    </details>
+  </div>
+
+  <div class="ex">
+    <div class="ex-head"><h4>Ü18 · Eigenen Text überarbeiten</h4><span class="tag lvl">Level 5</span><span class="tag lz">L11</span></div>
+    <p>Nimm einen beliebigen eigenen Text (oder die Geschichte aus der Prüfungssimulation unten)
+      und überarbeite ihn in drei Durchgängen: (1) Streichdurchgang, (2) Handlungsdurchgang,
+      (3) Schlussdurchgang. Dokumentiere pro Durchgang mindestens drei konkrete Änderungen.</p>
+    <details><summary>Vorgehen und Bewertungsraster anzeigen</summary>
+      <p><b>Durchgang 1 — Streichen.</b> Suche gezielt nach: Erläuterungen, die eine Handlung
+        doppeln; Adverbien bei Redebegleitsätzen («sagte sie traurig»); Sätze, die mit «weil»
+        eine Motivation nachliefern; Kitsch; jede Formulierung, die du schon einmal gelesen hast.
+        Zielmarke: 10–15 Prozent kürzer.</p>
+      <p><b>Durchgang 2 — In Handlung auflösen.</b> Markiere jedes Adjektiv, das eine Person oder
+        Stimmung bewertet, und ersetze es durch eine Handlung, einen Gegenstand oder eine
+        Äusserung. Prüfe zusätzlich, ob mindestens vier Darstellungsformen vorkommen und ob die
+        Perspektive durchgehalten ist.</p>
+      <p><b>Durchgang 3 — Anfang und Schluss.</b> Streiche den ersten Satz und lies weiter: Wird
+        es besser? Dann war es eine Einleitung. Streiche den letzten Satz und lies: Wird es
+        besser? Dann war es eine Erklärung. Erst jetzt den Titel aus den drei Varianten wählen.</p>
+      <p><b>Bewertungsraster (9 Punkte, je 1):</b> ausdrucksstarke Formulierungen · Beschreibung
+        als Handlung · Momentaufnahme am Anfang · offenes, pointiertes Ende · stimmiges
+        Figurenverhalten · deutlicher Konflikt · Konflikt betrifft auch die Lesenden ·
+        Leerstellen vorhanden · Symbolcharakter erkennbar · Atmosphäre über Situation vermittelt.</p>
+      <p><b>Diese Aufgabe ist bewusst offen</b> — es gibt keine Musterlösung, weil sie von deinem
+        Text abhängt. Entscheidend ist, dass du pro Durchgang wirklich etwas <em>streichst</em>.
+        Eine Überarbeitung, die den Text länger macht, ist meistens keine.</p>
+    </details>
+  </div>
+</section>
+
+<section id="quiz">
+  <h2>Quiz</h2>
+  <p class="section-sub">Zwölf Fragen zu den Begriffen, die in der Prüfung sitzen müssen. Die Antwortreihenfolge wird bei jedem Start neu gemischt.</p>
+  <div class="scorebar">
+    <span>Punktestand: <strong id="score">0</strong> / <strong id="total">0</strong></span>
+    <button type="button" id="reset">Quiz zurücksetzen</button>
+  </div>
+  <div id="quiz-list"></div>
+</section>
+
+<section id="simulation">
+  <h2>Prüfungssimulation</h2>
+  <p class="section-sub">Eine vollständige Prüfung unter realistischen Bedingungen. Plane 90 Minuten ein und arbeite ohne Hilfsmittel.</p>
+
+  <div class="card">
+    <h3>Teil A · Analyse (ca. 25 Minuten, 12 Punkte)</h3>
+    <p><b>A1 (3 P.)</b> Bestimme in den folgenden Stellen die Darstellungsform und begründe jeweils
+      mit einem formalen Merkmal.</p>
+    <ol class="clean">
+      <li>Niemand hatte ihr gesagt, dass es so lange dauern würde. Warum auch.</li>
+      <li>Die Frau am Schalter erklärte, der Antrag sei vor drei Wochen eingegangen und werde derzeit geprüft.</li>
+      <li>Ich warte. Ich warte jetzt seit zwei Stunden und niemand sagt mir etwas.</li>
+    </ol>
+    <p><b>A2 (3 P.)</b> Welche Erzählperspektive liegt in A1.1 vor? Nenne die Formel und erkläre,
+      wie sich die Wirkung verändern würde, wenn der Text auktorial erzählt wäre.</p>
+    <p><b>A3 (3 P.)</b> Nenne drei Merkmale der Kurzgeschichte und erläutere bei <em>einem</em>,
+      warum es inhaltlich notwendig ist — nicht nur formale Konvention.</p>
+    <p><b>A4 (3 P.)</b> Erkläre den Unterschied zwischen Symbol und Metapher und gib je ein eigenes
+      Beispiel.</p>
+    <details><summary>Musterlösung Teil A anzeigen</summary>
+      <p><b>A1.1 — Erlebte Rede.</b> 3. Person, Präteritum, kein Redebegleitsatz, kein
+        Anführungszeichen; das lakonische «Warum auch» ist eindeutig der Gedanke der Figur.
+        (1 P.)</p>
+      <p><b>A1.2 — Indirekte Rede.</b> Ohne Anführungszeichen, Konjunktiv I («sei», «werde»);
+        eine Figur gibt wieder, was eine andere gesagt hat. (1 P.)</p>
+      <p><b>A1.3 — Innerer Monolog.</b> 1. Person, Präsens, kein Erzähler dazwischen, Selbstgespräch.
+        (1 P.)</p>
+      <p><b>A2 — Personales Erzählen, Formel: Erzähler = Figur.</b> (1 P.) Der Erzähler weiss so
+        viel wie die Figur und schlüpft in ihre Haut; wir erfahren nur, was sie wahrnimmt und
+        denkt. (1 P.) Auktorial erzählt (Erzähler &gt; Figuren) wüsste der Erzähler, weshalb es
+        so lange dauert, und könnte die Gedanken der Schalterfrau mitteilen. Damit verschwände
+        die Unsicherheit, die die Szene trägt: Die Leserin wäre informiert statt ausgeliefert,
+        und die Spannung — das Nicht-Wissen — wäre weg. (1 P.)</p>
+      <p><b>A3 — drei Merkmale</b> aus: unmittelbarer Einstieg, wenige Figuren, kurzer Zeitraum,
+        Alltagskonflikt, offener Schluss, Andeutung statt Erklärung, Alltagssprache, Momentaufnahme,
+        fehlendes retardierendes Moment. (2 P. für drei korrekte Merkmale)<br>
+        <em>Beispielerläuterung (1 P.):</em> Der <b>offene Schluss</b> ist notwendig, weil die
+        Kurzgeschichte eine Frage an die Lesenden stellt. Würde der Konflikt aufgelöst, wäre die
+        Frage beantwortet und die Denkarbeit abgenommen — der Text hörte auf, nach dem Lesen
+        weiterzuwirken. Das Eisbergprinzip verlangt, dass der grössere Teil der Bedeutung beim
+        Publikum entsteht.</p>
+      <p><b>A4 — Unterschied (2 P.):</b> Die Bedeutung der Metapher entsteht aus der Verbindung
+        zweier Wörter und ist im Satz abgeschlossen; die Bedeutung des Symbols ist vollkommen
+        vom Kontext abhängig, baut sich über den ganzen Text auf und bleibt mehrdeutig.
+        <em>Beispiele (1 P.):</em> Metapher — «ein Meer von Lichtern». Symbol — der Schneefall in
+        Peter Stamms «Die ganze Nacht», der für die Unsicherheit des Mannes und deren Abklingen
+        steht, aber in einem anderen Text etwas völlig anderes bedeuten könnte.</p>
+    </details>
+  </div>
+
+  <div class="card">
+    <h3>Teil B · Textproduktion (ca. 60 Minuten, 28 Punkte)</h3>
+    <div class="callout">
+      <p><b>Aufgabe:</b> Verfasse eine Kurzgeschichte von 400 bis 600 Wörtern zum Schreibanlass
+        unten. Beachte die Merkmale der Textsorte.</p>
+      <p><b>Vorgaben:</b></p>
+      <ul class="clean">
+        <li>Personales Erzählen, 3. Person, Präteritum</li>
+        <li>Mindestens vier Darstellungsformen, davon mindestens einmal erlebte Rede und einmal indirekte Rede</li>
+        <li>Ein durchgehendes Symbol, das nicht erklärt wird</li>
+        <li>Offener Schluss</li>
+        <li>Erstelle vorab einen Schreibplan (wird mitbewertet)</li>
+        <li>Gib drei Titelalternativen an und markiere die gewählte</li>
+      </ul>
+      <p><b>Schreibanlass:</b> Zwei Menschen reisen gemeinsam im Zug. Als der Zug auf offener
+        Strecke hält, verschwindet der eine für «einen kurzen Moment», um den Grund für den Halt
+        zu erfahren. Als er nach über einer Stunde wiederkehrt, sieht er blass und verstört aus.
+        Auch auf Nachfrage schweigt er beharrlich. Was kann der Grund für sein seltsames
+        Verhalten sein? — Erzähle aus der Sicht der zurückgebliebenen Person.</p>
+    </div>
+    <details><summary>Bewertungsraster und Lösungshinweise anzeigen</summary>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Kriterium</th><th>Punkte</th><th>Worauf geachtet wird</th></tr></thead>
+          <tbody>
+            <tr><td class="term">Schreibplan</td><td>4</td><td>Alle Rubriken gefüllt, Konflikt und Wendepunkt bereits erkennbar, Symbol benannt.</td></tr>
+            <tr><td class="term">Unmittelbarer Einstieg</td><td>3</td><td>Erster Satz ist Tätigkeit, Äusserung oder Situation; keine Vorstellung der Figuren, keine Hinführung.</td></tr>
+            <tr><td class="term">Konflikt und Wendepunkt</td><td>5</td><td>Erkennbare gegensätzliche Kräfte; eine Stelle, an der etwas kippt; Konflikt betrifft auch die Lesenden.</td></tr>
+            <tr><td class="term">Show, don't tell</td><td>5</td><td>Sinneseindrücke, konkrete Wörter, indirekte Charakterisierung; keine Gefühlsetiketten.</td></tr>
+            <tr><td class="term">Darstellungsformen</td><td>4</td><td>Mindestens vier, korrekt realisiert; erlebte Rede formal richtig (3. Person/Präteritum); indirekte Rede im Konjunktiv.</td></tr>
+            <tr><td class="term">Perspektive</td><td>2</td><td>Personal durchgehalten, kein Blick in den Kopf der zweiten Figur.</td></tr>
+            <tr><td class="term">Symbol</td><td>3</td><td>Vorhanden, mindestens zweimal, verändert sich, wird nicht erklärt.</td></tr>
+            <tr><td class="term">Offener Schluss und Titel</td><td>2</td><td>Kurz, pointiert, keine Moral; drei Titelvarianten, gewählte passt.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h4>Lösungshinweise</h4>
+      <ul class="clean">
+        <li><b>Die Falle dieser Aufgabe</b> ist die Versuchung, aufzulösen, was draussen passiert
+          ist. Genau das darfst du nicht. Die Perspektivvorgabe («aus Sicht der zurückgebliebenen
+          Person») macht das Schweigen zum eigentlichen Thema — du <em>kannst</em> es gar nicht
+          wissen, weil deine Perspektivfigur es nicht weiss.</li>
+        <li><b>Der Konflikt liegt nicht draussen, sondern im Abteil:</b> Die Perspektivfigur will
+          wissen, was los ist; die andere schweigt. Das ist ein Beziehungskonflikt, überlagert
+          von einem persönlichen (nachfragen oder aushalten?).</li>
+        <li><b>Symbolideen:</b> das stillstehende Landschaftsbild im Fenster, das sich nicht mehr
+          bewegt; zwei Kaffeebecher, von denen einer kalt wird; die Reflexion im Fensterglas, in
+          der man beide sieht.</li>
+        <li><b>Erlebte Rede unterbringen:</b> «Warum sagte er nichts? Eine Stunde, und nicht ein
+          Wort.»</li>
+        <li><b>Indirekte Rede unterbringen:</b> Eine Durchsage oder eine Schaffnerin: «Die
+          Schaffnerin erklärte, es gebe eine Verzögerung auf der Strecke, man bitte um Geduld.»
+          — gleich doppelt nützlich, weil der Konjunktiv hier die amtliche Distanz hörbar macht.</li>
+        <li><b>Schluss:</b> Der Zug fährt wieder an; die Perspektivfigur stellt die Frage nicht
+          mehr. Oder: Sie legt ihre Hand auf seine, und er lässt es zu. Nichts erklären.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section id="lastminute">
+  <h2>Last-Minute-Repetition</h2>
+  <p class="section-sub">Die letzte halbe Stunde vor der Prüfung. Ersetzt die Zusammenfassung nicht.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Auswendig abrufbar?</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" aria-label="Check 1"><span>Ich kann acht Merkmale der Kurzgeschichte aufzählen.</span></li>
+        <li><input type="checkbox" aria-label="Check 2"><span>Personal = Erzähler <b>=</b> Figur · auktorial = Erzähler <b>&gt;</b> Figuren · neutral = Erzähler <b>&lt;</b> Figuren.</span></li>
+        <li><input type="checkbox" aria-label="Check 3"><span>Erzählerrede: Bericht · Beschreibung/Charakterisierung · Kommentar.</span></li>
+        <li><input type="checkbox" aria-label="Check 4"><span>Figurenrede: direkte · indirekte · erlebte Rede · innerer Monolog (+ Bewusstseinsstrom).</span></li>
+        <li><input type="checkbox" aria-label="Check 5"><span>Erlebte Rede = 3. Person + Präteritum. Innerer Monolog = 1. Person + Präsens.</span></li>
+        <li><input type="checkbox" aria-label="Check 6"><span>Indirekte Rede: Konjunktiv I, Ausweichen auf II bei Formgleichheit; Indikativ = Zustimmung, Konj. II trotz möglichem I = Zweifel.</span></li>
+        <li><input type="checkbox" aria-label="Check 7"><span>Fünf Konfliktarten: persönlich · Beziehung · Bewertung · Ressourcen · vs. Natur/Technik/Übernatürliches.</span></li>
+        <li><input type="checkbox" aria-label="Check 8"><span>Spannungsbogen: Anfang → Entwicklung → Höhepunkt/Wendepunkt → kurzer Schluss.</span></li>
+        <li><input type="checkbox" aria-label="Check 9"><span>Zeitgestaltung: chronologisch · Rückblende · Vorausdeutung.</span></li>
+        <li><input type="checkbox" aria-label="Check 10"><span>Symbol ≠ Metapher: kontextabhängig statt wortgebunden.</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Die sechs Sätze, die du beim Schreiben im Kopf hast</h3>
+      <ol class="clean">
+        <li><b>Mitten hinein.</b> Der erste Satz ist eine Handlung, keine Vorstellung.</li>
+        <li><b>Alles ist in Handlung aufzulösen.</b> Personen, Umstände, Stimmungen, Örtlichkeiten.</li>
+        <li><b>Nichts zerreden, sondern verbergen.</b> Eisberg.</li>
+        <li><b>Eine Perspektive, durchgehalten bis zum Schluss.</b></li>
+        <li><b>Ein Symbol, dreimal gezeigt, nie erklärt.</b></li>
+        <li><b>Der letzte Satz stellt eine Frage — er beantwortet keine.</b></li>
+      </ol>
+      <h4>Zeitplan für 90 Minuten Textproduktion</h4>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Minuten</th><th>Was</th></tr></thead>
+          <tbody>
+            <tr><td class="term">0–5</td><td>Aufgabenstellung lesen, Vorgaben markieren</td></tr>
+            <tr><td class="term">5–15</td><td>Schreibplan stichwortartig, erster Satz formuliert</td></tr>
+            <tr><td class="term">15–60</td><td>Erstversion, breiter Rand</td></tr>
+            <tr><td class="term">60–80</td><td>Drei Überarbeitungsdurchgänge (streichen · in Handlung auflösen · Anfang und Schluss)</td></tr>
+            <tr><td class="term">80–90</td><td>Titel wählen, Rechtschreibung, Darstellungsformen gegenchecken</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Schnelltest vor der Abgabe</h3>
+    <ul class="checklist">
+      <li><input type="checkbox" aria-label="Abgabe 1"><span>Erster Satz: Handlung, Äusserung oder Situation — keine Einleitung?</span></li>
+      <li><input type="checkbox" aria-label="Abgabe 2"><span>Höchstens zwei handelnde Figuren?</span></li>
+      <li><input type="checkbox" aria-label="Abgabe 3"><span>Ein Schauplatz, kurzer Zeitraum?</span></li>
+      <li><input type="checkbox" aria-label="Abgabe 4"><span>Konflikt erkennbar, Wendepunkt vorhanden?</span></li>
+      <li><input type="checkbox" aria-label="Abgabe 5"><span>Mindestens vier Darstellungsformen belegbar?</span></li>
+      <li><input type="checkbox" aria-label="Abgabe 6"><span>Indirekte Rede im Konjunktiv?</span></li>
+      <li><input type="checkbox" aria-label="Abgabe 7"><span>Kein Charakter-Adjektiv ohne zugehörige Handlung?</span></li>
+      <li><input type="checkbox" aria-label="Abgabe 8"><span>Symbol vorhanden und nirgends erklärt?</span></li>
+      <li><input type="checkbox" aria-label="Abgabe 9"><span>Perspektive durchgehalten, kein Blick in den zweiten Kopf?</span></li>
+      <li><input type="checkbox" aria-label="Abgabe 10"><span>Schluss offen, keine Moral, kein «und so lernte sie»?</span></li>
+      <li><input type="checkbox" aria-label="Abgabe 11"><span>Titel gewählt und passt zum fertigen Text?</span></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Prüfungszusammenfassung «Eine Kurzgeschichte schreiben» · BMSW Deutsch · Literarisches
+    Schreiben. Grundlage: die vier Dossiers zu den literarischen Schreibtechniken
+    (Show don't tell · Darstellungsformen · Konflikt · Symbole), das Lehrmittelkapitel
+    «Kreative Texte», der Schreibplan «Vom leeren Blatt zur fertigen Geschichte» samt
+    Endredaktionsbogen sowie Peter Stamms «Die ganze Nacht».</p>
+  <p><a class="backlink" href="../../../index.html">← zurück zu StudyHub</a></p>
+</footer>
+
+</div>
+</div>
+<script>
+(function () {
+  "use strict";
+
+  var QUESTIONS = [
+    { q: "Welches Merkmal gehört NICHT zur Kurzgeschichte?",
+      o: ["Das retardierende Moment", "Der unmittelbare Einstieg", "Der offene Schluss", "Die geringe Figurenzahl"], a: 0,
+      e: "Das retardierende Moment ist der 4. Akt des klassischen Dramas. In der Kurzgeschichte fehlt dafür schlicht der Platz." },
+    { q: "«Erzähler > Figuren» — welche Perspektive ist gemeint?",
+      o: ["Auktoriales Erzählen", "Personales Erzählen", "Neutrales Erzählen", "Ich-Erzählung"], a: 0,
+      e: "Der auktoriale Erzähler steht ausserhalb, kennt aber die Gedanken aller Figuren und den weiteren Lauf der Handlung." },
+    { q: "«Warum hatte sie schon wieder genickt?» — welche Darstellungsform?",
+      o: ["Erlebte Rede", "Innerer Monolog", "Indirekte Rede", "Erzählerkommentar"], a: 0,
+      e: "3. Person und Präteritum ohne Redebegleitsatz: erlebte Rede. Innerer Monolog stünde in der 1. Person und im Präsens." },
+    { q: "Welche Form hat der innere Monolog?",
+      o: ["1. Person, Präsens", "3. Person, Präteritum", "1. Person, Präteritum", "3. Person, Präsens"], a: 0,
+      e: "Ich-Form und Präsens verdeutlichen Gedanken und Gefühle ohne Dazwischentreten eines Erzählers." },
+    { q: "«Walter sagt, er wäre krank.» Was schwingt mit, wenn Konjunktiv I möglich gewesen wäre?",
+      o: ["Zweifel an der Wahrheit der Aussage", "Zustimmung zur Aussage", "Nichts, es ist die Standardform", "Dass Walter selbst zweifelt"], a: 0,
+      e: "Konjunktiv II, obwohl Konjunktiv I möglich wäre, signalisiert Zweifel. Neutral wäre «er sei krank», zustimmend «er ist krank»." },
+    { q: "Wann weicht man in der indirekten Rede auf Konjunktiv II aus?",
+      o: ["Wenn sich Konjunktiv I nicht vom Indikativ unterscheidet", "Immer in der Vergangenheit", "Immer in der 1. Person", "Wenn der Satz eine Frage ist"], a: 0,
+      e: "«Sie kommen später» bleibt im Konjunktiv I «sie kommen» — ununterscheidbar. Deshalb: «sie kämen»." },
+    { q: "Was unterscheidet das Symbol von der Metapher?",
+      o: ["Seine Bedeutung hängt vollkommen vom Kontext ab", "Es besteht immer aus zwei Wörtern", "Es steht immer am Textende", "Es ist eindeutiger als die Metapher"], a: 0,
+      e: "Die Metapher erschliesst sich aus der Wortverbindung, das Symbol erst aus dem Zusammenhang der ganzen Geschichte." },
+    { q: "Welche Aussage über «show, don't tell» stimmt?",
+      o: ["Nicht alles muss gezeigt werden; für Zeitsprünge ist Tell angebracht", "Tell ist in literarischen Texten grundsätzlich verboten", "Show bedeutet, möglichst viele Adjektive zu verwenden", "Show funktioniert nur in der Ich-Form"], a: 0,
+      e: "Show braucht mehr Platz. Um längere Zeitabschnitte zu überbrücken, muss im Tell-Stil erzählt werden." },
+    { q: "Welche Verben sollte man beim Zeigen möglichst weglassen?",
+      o: ["Verben des Intellekts wie denken, wissen, verstehen", "Verben der Bewegung wie gehen, laufen", "Hilfsverben wie haben und sein", "Verben der Wahrnehmung wie riechen, schmecken"], a: 0,
+      e: "Sie werden durch spezifische Beschreibungen der sensorischen Welt ersetzt. Wahrnehmungsverben sind im Gegenteil erwünscht." },
+    { q: "Ein Konflikt entsteht nach der Konstruktionsregel dann, wenn …",
+      o: ["die Figur nicht bekommt, was sie will", "zwei Figuren sich hassen", "etwas Gefährliches passiert", "die Figur eine schlechte Entscheidung trifft"], a: 0,
+      e: "Wunsch plus Hindernis. Deshalb lautet der zweite Planungsschritt: Entscheide, was deine Figur will, und stelle ihr dann ein Hindernis in den Weg." },
+    { q: "Welche Konfliktart liegt vor, wenn die Protagonistin gegen Moralvorstellungen ihres Umfelds steht?",
+      o: ["Bewertungskonflikt", "Ressourcenkonflikt", "Persönlicher Konflikt", "Beziehungskonflikt"], a: 0,
+      e: "Protagonistin vs. Gesellschaft bzw. Moralvorstellungen. Der persönliche Konflikt wäre Protagonistin vs. sich selbst." },
+    { q: "Welches Kriterium steht NICHT auf dem Endredaktionsbogen für Kurzgeschichten?",
+      o: ["Wird die Handlung chronologisch und lückenlos erzählt?", "Wird das zu Beschreibende als Handlung dargeboten?", "Werden gezielt Leerstellen gelassen?", "Wird Atmosphäre über Situationen und Handlungen vermittelt?"], a: 0,
+      e: "Im Gegenteil: Der Text soll gerade durch Verschlüsseltes und Ausgespartes zum Nachdenken anregen. Lückenlosigkeit ist kein Ziel." }
+  ];
+
+  var container = document.getElementById("quiz-list");
+  var scoreEl = document.getElementById("score");
+  var totalEl = document.getElementById("total");
+  var score = 0;
+
+  function build() {
+    container.innerHTML = "";
+    score = 0;
+    scoreEl.textContent = "0";
+    totalEl.textContent = String(QUESTIONS.length);
+
+    QUESTIONS.forEach(function (item, i) {
+      var box = document.createElement("div");
+      box.className = "quiz-q";
+
+      var q = document.createElement("p");
+      q.className = "q";
+      q.textContent = (i + 1) + ". " + item.q;
+      box.appendChild(q);
+
+      var opts = document.createElement("div");
+      opts.className = "opts";
+
+      var order = item.o.map(function (text, idx) { return { text: text, idx: idx }; });
+      for (var k = order.length - 1; k > 0; k--) {
+        var j = Math.floor(Math.random() * (k + 1));
+        var tmp = order[k]; order[k] = order[j]; order[j] = tmp;
+      }
+
+      var fb = document.createElement("p");
+      fb.className = "fb";
+
+      order.forEach(function (opt) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "opt";
+        btn.textContent = opt.text;
+        btn.addEventListener("click", function () {
+          if (box.dataset.done === "1") { return; }
+          box.dataset.done = "1";
+          var buttons = opts.querySelectorAll("button");
+          Array.prototype.forEach.call(buttons, function (b) { b.disabled = true; });
+          if (opt.idx === item.a) {
+            btn.classList.add("correct");
+            score++;
+            fb.textContent = "Richtig. " + item.e;
+          } else {
+            btn.classList.add("wrong");
+            Array.prototype.forEach.call(buttons, function (b) {
+              if (b.textContent === item.o[item.a]) { b.classList.add("correct"); }
+            });
+            fb.textContent = "Nicht ganz. " + item.e;
+          }
+          scoreEl.textContent = String(score);
+        });
+        opts.appendChild(btn);
+      });
+
+      box.appendChild(opts);
+      box.appendChild(fb);
+      container.appendChild(box);
+    });
+  }
+
+  document.getElementById("reset").addEventListener("click", build);
+  build();
+})();
+</script>
+</body>
+</html>
